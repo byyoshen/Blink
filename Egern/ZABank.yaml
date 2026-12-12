@@ -1,5 +1,7 @@
-# 规则名称: ZABank
-# 规则统计: 3
+# Blink Canonical Rules
+# App: ZABank | Client: egern | View: full
+# Stats: Emitted=3 | Dropped=0
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 domain_suffix_set:
 - za.group

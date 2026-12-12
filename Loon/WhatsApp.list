@@ -1,5 +1,7 @@
-# 规则名称: WhatsApp
-# 规则统计: 11
+# Blink Canonical Rules
+# App: WhatsApp | Client: loon | View: full
+# Stats: Emitted=11 | Dropped=0
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,whatsapp-plus.info

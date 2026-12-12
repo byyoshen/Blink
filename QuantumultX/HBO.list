@@ -1,6 +1,9 @@
-# 规则名称: HBO
-# 规则统计: 46
+# Blink Canonical Rules
+# App: HBO | Client: quantumultx | View: full
+# Stats: Emitted=49 | Dropped=1 (PROCESS-NAME:1)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
+HOST-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,policy
 HOST-SUFFIX,bcbolthboa-a.akamaihd.net,policy
 HOST-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net,policy
 HOST-SUFFIX,cinemax.com,policy
@@ -47,3 +50,5 @@ HOST-SUFFIX,nowe.hk,policy
 HOST-SUFFIX,players.brightcove.net,policy
 HOST-SUFFIX,warnermediacdn.com,policy
 HOST-SUFFIX,youboranqs01.com,policy
+USER-AGENT,HBO%20NOW*,policy
+USER-AGENT,HBOMAX*,policy

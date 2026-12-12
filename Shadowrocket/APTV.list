@@ -1,5 +1,7 @@
-# 规则名称: APTV
-# 规则统计: 31
+# Blink Canonical Rules
+# App: APTV | Client: shadowrocket | View: full
+# Stats: Emitted=31 | Dropped=0
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 DOMAIN,2a7ce3b9.wurl.com
 DOMAIN,a1xs.vip

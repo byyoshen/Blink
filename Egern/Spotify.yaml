@@ -1,5 +1,7 @@
-# 规则名称: Spotify
-# 规则统计: 28
+# Blink Canonical Rules
+# App: Spotify | Client: egern | View: full
+# Stats: Emitted=28 | Dropped=1 (PROCESS-NAME:1)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 no_resolve: true
 domain_set:

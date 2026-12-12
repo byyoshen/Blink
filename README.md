@@ -9,7 +9,7 @@
 
 </div>
 
-Blink 是面向八种代理客户端的分流规则与配置文件。它把按 App 审计过的规则编译为一份 canonical 规则，渲染成各客户端的原生格式，并提供可直接导入的完整配置文件。
+Blink 是面向 Apple 生态六种代理客户端（Surge、Shadowrocket、Loon、Stash、Egern、Quantumult X）的分流规则与配置文件。它把按 App 审计过的规则编译为一份 canonical 规则，渲染成各客户端的原生格式，并提供可直接导入的完整配置文件。
 
 > [!IMPORTANT]
 > 仅供个人学习研究使用。使用前请阅读 [DISCLAIMER.md](DISCLAIMER.md) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
@@ -33,9 +33,9 @@ Blink 是面向八种代理客户端的分流规则与配置文件。它把按 A
 
 ### Blink 是什么
 
-- **规则集**：按 App 划分的分流规则，一份 canonical 规则渲染为 Surge、Shadowrocket、Loon、Stash、mihomo、Egern、Quantumult X、sing-box 八种格式。
-- **配置文件**：八个客户端各一份完整配置（[`Profiles/`](Profiles/)），人工维护，策略组结构一致。
-- **支持分层**：完整支持 Surge、Shadowrocket、Loon、Stash、Egern、Quantumult X（iPhone、iPad；除 Egern 外都有 Mac 版），网页入口的新功能和图解只做这六个。FlClash（mihomo 内核）为基础支持。sing-box 不再在网页入口显示，规则集与配置文件照常发布，链接不变。
+- **规则集**：按 App 划分的分流规则，一份 canonical 规则渲染为 Surge、Shadowrocket、Loon、Stash、Egern、Quantumult X 六种 Apple 生态原生格式。
+- **配置文件**：六个客户端各一份完整配置（[`Profiles/`](Profiles/)），人工维护，策略组结构一致。
+- **聚焦 Apple 生态六端**：Surge、Shadowrocket、Loon、Stash、Egern、Quantumult X 全部完整支持（iPhone、iPad；除 Egern 外都有 Mac 版）。原 `mihomo/`、`SingBox/` 与对应旧配置已停止维护并在公开仓库软冻结，不再进入每日更新与门户入口。
 - **唯一规则来源**：其他作者的清单、厂商公开数据和 Surge 日志都是原料。每条规则是否收录，由 Blink 决定。
 - **网页入口**：[blink.wendylala.com](https://blink.wendylala.com/) 提供规则查询、接入片段生成和配置文件导入。
 
@@ -77,17 +77,14 @@ Blink 是面向八种代理客户端的分流规则与配置文件。它把按 A
 | Shadowrocket | `[Rule]` | `RULE-SET,<URL>,<策略>` | `Shadowrocket/` |
 | Loon | `[Remote Rule]` | `URL, policy=<策略>, tag=<App>, enabled=true` | `Loon/` |
 | Stash | `rule-providers` + `rules` | `RULE-SET,<App>,<策略>` | `Stash/` |
-| mihomo | `rule-providers` + `rules` | `RULE-SET,<App>,<策略>` | `mihomo/` |
 | Egern | `rules` | `rule_set: {match: <URL>, policy: <策略>}` | `Egern/` |
 | Quantumult X | `[filter_remote]` | `URL, tag=<App>, force-policy=<策略>, …` | `QuantumultX/` |
-| sing-box | `route.rule_set` + `route.rules` | `{"rule_set": ["<App>"], "outbound": "<出站>"}` | `SingBox/` |
 
 **目录关系**
 
-- `Surge/`、`Loon/`、`Shadowrocket/`、`Stash/` 四个目录的内容逐字节相同。
-- `mihomo/` 与它们相同，但去掉 `USER-AGENT` 行。Clash 系内核没有该类型，构建器显式丢弃并计数，不做静默转换。
-- `Egern/` 与 `QuantumultX/` 丢弃 `PROCESS-NAME`，sing-box 丢弃 `USER-AGENT`。丢弃数记录在 `manifest.json`。
-- `Clash/` 目录已更名为 `mihomo/`，旧 raw 地址不再可用。
+- 六端均从同一份 canonical 规则编译，文件头统一采用自描述确定性头（标注 `Emitted` 与 `Dropped` 数量及跳过类型，不含动态时间戳以保证确定性 SHA256）。
+- `Surge/` 保留全部 7 类规则；`Shadowrocket/`、`Loon/`、`Egern/`、`QuantumultX/` 显式丢弃不支持的 `PROCESS-NAME` 并计数；`Stash/` 显式丢弃不支持的 `USER-AGENT` 并计数（其 `-ip.conf` 采用裸 CIDR，配合 `behavior: ipcidr`）。
+- 历史上发布过的 `mihomo/` 与 `SingBox/` 已冻结停止维护。
 
 **引用片段**
 
@@ -108,7 +105,7 @@ https://raw.githubusercontent.com/byyoshen/Blink/main/Loon/<App>.list, policy=<�
 Quantumult X：`[filter_remote]` 段。
 
 ```ini
-https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/<App>.list, tag=<App>, force-policy=<你的策略>, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/<App>.list, tag=<App>, force-policy=<你的策略>, update-interval=86400, opt-parser=false, enabled=true
 ```
 
 Stash：

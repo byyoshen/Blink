@@ -1,5 +1,7 @@
-# 规则名称: Spotify
-# 规则统计: 29
+# Blink Canonical Rules
+# App: Spotify | Client: loon | View: full
+# Stats: Emitted=28 | Dropped=1 (PROCESS-NAME:1)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN,spotify.com.edgesuite.net
@@ -28,5 +30,4 @@ DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-SUFFIX,tospotify.com
 DOMAIN-KEYWORD,-spotify-com
 USER-AGENT,Spotify*
-PROCESS-NAME,com.spotify.music
 IP-CIDR,35.186.224.47/32,no-resolve

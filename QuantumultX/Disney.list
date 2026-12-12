@@ -1,5 +1,7 @@
-# 规则名称: Disney
-# 规则统计: 172
+# Blink Canonical Rules
+# App: Disney | Client: quantumultx | View: full
+# Stats: Emitted=173 | Dropped=2 (PROCESS-NAME:2)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 HOST-SUFFIX,20thcenturystudios.com.au,policy
 HOST-SUFFIX,20thcenturystudios.com.br,policy
@@ -8,6 +10,7 @@ HOST-SUFFIX,abc-studios.com,policy
 HOST-SUFFIX,abc.com,policy
 HOST-SUFFIX,abcnews.com,policy
 HOST-SUFFIX,abcnews.edgesuite.net,policy
+HOST-SUFFIX,abcnews.go.com,policy
 HOST-SUFFIX,adobedtm.com,policy
 HOST-SUFFIX,adventuresbydisney.com,policy
 HOST-SUFFIX,babble.com,policy
@@ -17,6 +20,8 @@ HOST-SUFFIX,bamgrid.com,policy
 HOST-SUFFIX,beautyandthebeastmusical.co.uk,policy
 HOST-SUFFIX,braze.com,policy
 HOST-SUFFIX,cdn.optimizely.com,policy
+HOST-SUFFIX,cdn.registerdisney.go.com,policy
+HOST-SUFFIX,cdn.unid.go.com,policy
 HOST-SUFFIX,conviva.com,policy
 HOST-SUFFIX,d9.flashtalking.com,policy
 HOST-SUFFIX,dilcdn.com,policy
@@ -122,6 +127,7 @@ HOST-SUFFIX,dssott.com,policy
 HOST-SUFFIX,dtci.co,policy
 HOST-SUFFIX,dtci.technology,policy
 HOST-SUFFIX,edgedatg.com,policy
+HOST-SUFFIX,espn.api.edge.bamgrid.com,policy
 HOST-SUFFIX,espn.co.uk,policy
 HOST-SUFFIX,espn.com,policy
 HOST-SUFFIX,espn.hb.omtrdc.net,policy
@@ -133,7 +139,6 @@ HOST-SUFFIX,execute-api.us-east-1.amazonaws.com,policy
 HOST-SUFFIX,go-disneyworldgo.com,policy
 HOST-SUFFIX,go.com,policy
 HOST-SUFFIX,hotstar-cdn.net,policy
-HOST-SUFFIX,hotstar-labs.com,policy
 HOST-SUFFIX,hotstar.com,policy
 HOST-SUFFIX,hotstarext.com,policy
 HOST-SUFFIX,hsprepack.akamaized.net,policy
@@ -161,8 +166,6 @@ HOST-SUFFIX,sorcerersarena.com,policy
 HOST-SUFFIX,spaindisney.com,policy
 HOST-SUFFIX,star-brasil.com,policy
 HOST-SUFFIX,star-latam.com,policy
-HOST-SUFFIX,starott.com,policy
-HOST-SUFFIX,starplus.com,policy
 HOST-SUFFIX,starwars.com,policy
 HOST-SUFFIX,starwarsgalacticstarcruiser.com,policy
 HOST-SUFFIX,starwarskids.com,policy

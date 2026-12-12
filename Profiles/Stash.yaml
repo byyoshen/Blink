@@ -204,31 +204,31 @@ rule-providers:
     interval: 86400
   X_ip:
     type: http
-    behavior: classical
+    behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/X-ip.conf
     interval: 86400
   Telegram_ip:
     type: http
-    behavior: classical
+    behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Telegram-ip.conf
     interval: 86400
   Netflix_ip:
     type: http
-    behavior: classical
+    behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Netflix-ip.conf
     interval: 86400
   Spotify_ip:
     type: http
-    behavior: classical
+    behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Spotify-ip.conf
     interval: 86400
   Google_ip:
     type: http
-    behavior: classical
+    behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Google-ip.conf
     interval: 86400

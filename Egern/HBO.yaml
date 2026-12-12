@@ -1,7 +1,10 @@
-# 规则名称: HBO
-# 规则统计: 46
+# Blink Canonical Rules
+# App: HBO | Client: egern | View: full
+# Stats: Emitted=49 | Dropped=1 (PROCESS-NAME:1)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 domain_suffix_set:
+- 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 - bcbolthboa-a.akamaihd.net
 - cf-images.ap-southeast-1.prod.boltdns.net
 - cinemax.com
@@ -48,3 +51,6 @@ domain_suffix_set:
 - players.brightcove.net
 - warnermediacdn.com
 - youboranqs01.com
+user_agent_set:
+- HBO%20NOW*
+- HBOMAX*

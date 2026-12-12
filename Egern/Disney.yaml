@@ -1,5 +1,7 @@
-# 规则名称: Disney
-# 规则统计: 172
+# Blink Canonical Rules
+# App: Disney | Client: egern | View: full
+# Stats: Emitted=173 | Dropped=2 (PROCESS-NAME:2)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 domain_suffix_set:
 - 20thcenturystudios.com.au
@@ -9,6 +11,7 @@ domain_suffix_set:
 - abc.com
 - abcnews.com
 - abcnews.edgesuite.net
+- abcnews.go.com
 - adobedtm.com
 - adventuresbydisney.com
 - babble.com
@@ -18,6 +21,8 @@ domain_suffix_set:
 - beautyandthebeastmusical.co.uk
 - braze.com
 - cdn.optimizely.com
+- cdn.registerdisney.go.com
+- cdn.unid.go.com
 - conviva.com
 - d9.flashtalking.com
 - dilcdn.com
@@ -123,6 +128,7 @@ domain_suffix_set:
 - dtci.co
 - dtci.technology
 - edgedatg.com
+- espn.api.edge.bamgrid.com
 - espn.co.uk
 - espn.com
 - espn.hb.omtrdc.net
@@ -134,7 +140,6 @@ domain_suffix_set:
 - go-disneyworldgo.com
 - go.com
 - hotstar-cdn.net
-- hotstar-labs.com
 - hotstar.com
 - hotstarext.com
 - hsprepack.akamaized.net
@@ -162,8 +167,6 @@ domain_suffix_set:
 - spaindisney.com
 - star-brasil.com
 - star-latam.com
-- starott.com
-- starplus.com
 - starwars.com
 - starwarsgalacticstarcruiser.com
 - starwarskids.com

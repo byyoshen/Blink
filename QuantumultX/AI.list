@@ -1,7 +1,10 @@
-# 规则名称: AI
-# 规则统计: 59
+# Blink Canonical Rules
+# App: AI | Client: quantumultx | View: full
+# Stats: Emitted=64 | Dropped=0
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 HOST,ai.google.dev,policy
+HOST,aicode.googleapis.com,policy
 HOST,aida.googleapis.com,policy
 HOST,aisandbox-pa.googleapis.com,policy
 HOST,alkalicore-pa.clients6.google.com,policy
@@ -9,10 +12,13 @@ HOST,antigravity-unleash.goog,policy
 HOST,antigravity.google,policy
 HOST,api.github.com,policy
 HOST,api.jetbrains.ai,policy
+HOST,bridge.claudeusercontent.com,policy
+HOST,claude.site,policy
+HOST,cloud.zed.dev,policy
 HOST,daily-cloudcode-pa.googleapis.com,policy
+HOST,daily-cloudcode-pa.sandbox.googleapis.com,policy
 HOST,file.oaiusercontent.com,policy
 HOST,gateway.ai.cloudflare.com,policy
-HOST,inference.codeium.com,policy
 HOST,jules.google.com,policy
 HOST,openrouter.ai,policy
 HOST,robinfrontend-pa.googleapis.com,policy
@@ -52,6 +58,7 @@ HOST-SUFFIX,notebooklm.google.com,policy
 HOST-SUFFIX,oaistatic.com,policy
 HOST-SUFFIX,oaiusercontent.com,policy
 HOST-SUFFIX,openart.ai,policy
+HOST-SUFFIX,opencode.ai,policy
 HOST-SUFFIX,perplexity.ai,policy
 HOST-SUFFIX,poe.com,policy
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,policy

@@ -1,5 +1,7 @@
-# 规则名称: PayPal
-# 规则统计: 248
+# Blink Canonical Rules
+# App: PayPal | Client: quantumultx | View: full
+# Stats: Emitted=246 | Dropped=0
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 HOST-SUFFIX,account-paypal.info,policy
 HOST-SUFFIX,account-paypal.net,policy
@@ -111,7 +113,6 @@ HOST-SUFFIX,paypal-mainstreet.net,policy
 HOST-SUFFIX,paypal-marketing.com,policy
 HOST-SUFFIX,paypal-media.com,policy
 HOST-SUFFIX,paypal-merchantloyalty.com,policy
-HOST-SUFFIX,paypal-mktg.com,policy
 HOST-SUFFIX,paypal-mobilemoney.com,policy
 HOST-SUFFIX,paypal-network.org,policy
 HOST-SUFFIX,paypal-notice.com,policy
@@ -247,5 +248,4 @@ HOST-SUFFIX,xoom.io,policy
 HOST-SUFFIX,xoom.net.cn,policy
 HOST-SUFFIX,xoom.us,policy
 HOST-SUFFIX,xoomcom.com,policy
-HOST-KEYWORD,paypal,policy
 USER-AGENT,PayPal*,policy

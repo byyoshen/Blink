@@ -1,5 +1,7 @@
-# 规则名称: Netflix
-# 规则统计: 467
+# Blink Canonical Rules
+# App: Netflix | Client: stash | View: full
+# Stats: Emitted=466 | Dropped=1 (USER-AGENT:1)
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,flxvpn.net
@@ -32,7 +34,6 @@ DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,dualstack.apiproxy-
 DOMAIN-KEYWORD,dualstack.ichnaea-web-
 DOMAIN-KEYWORD,netflixdnstest
-USER-AGENT,Argo*
 PROCESS-NAME,com.netflix.mediaclient
 IP-CIDR,103.87.204.0/22,no-resolve
 IP-CIDR,103.87.205.0/24,no-resolve
