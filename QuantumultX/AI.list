@@ -1,6 +1,6 @@
 # Blink Canonical Rules
 # App: AI | Client: quantumultx | View: full
-# Stats: Emitted=64 | Dropped=0
+# Stats: Emitted=92 | Dropped=0
 # Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 HOST,ai.google.dev,policy
@@ -8,6 +8,9 @@ HOST,aicode.googleapis.com,policy
 HOST,aida.googleapis.com,policy
 HOST,aisandbox-pa.googleapis.com,policy
 HOST,alkalicore-pa.clients6.google.com,policy
+HOST,ant.dev,policy
+HOST,anthropic.com.cdn.cloudflare.net,policy
+HOST,anthropic.team,policy
 HOST,antigravity-unleash.goog,policy
 HOST,antigravity.google,policy
 HOST,api.github.com,policy
@@ -15,6 +18,8 @@ HOST,api.jetbrains.ai,policy
 HOST,bridge.claudeusercontent.com,policy
 HOST,claude.site,policy
 HOST,cloud.zed.dev,policy
+HOST,colab.research.google.com,policy
+HOST,copilot.microsoft.com,policy
 HOST,daily-cloudcode-pa.googleapis.com,policy
 HOST,daily-cloudcode-pa.sandbox.googleapis.com,policy
 HOST,file.oaiusercontent.com,policy
@@ -22,11 +27,14 @@ HOST,gateway.ai.cloudflare.com,policy
 HOST,jules.google.com,policy
 HOST,openrouter.ai,policy
 HOST,robinfrontend-pa.googleapis.com,policy
+HOST,servd-anthropic-website.b-cdn.net,policy
 HOST,server.codeium.com,policy
 HOST,server.self-serve.windsurf.com,policy
 HOST-SUFFIX,ai.com,policy
 HOST-SUFFIX,aistudio.google.com,policy
 HOST-SUFFIX,anthropic.com,policy
+HOST-SUFFIX,anthropic.com.cn,policy
+HOST-SUFFIX,antspace.dev,policy
 HOST-SUFFIX,bard.google.com,policy
 HOST-SUFFIX,chat.com,policy
 HOST-SUFFIX,chatgpt.com,policy
@@ -34,13 +42,24 @@ HOST-SUFFIX,chatgpt.livekit.cloud,policy
 HOST-SUFFIX,chatgpt.site,policy
 HOST-SUFFIX,clau.de,policy
 HOST-SUFFIX,claude.ai,policy
+HOST-SUFFIX,claude.app,policy
 HOST-SUFFIX,claude.com,policy
+HOST-SUFFIX,claude.dev,policy
+HOST-SUFFIX,claude.new,policy
+HOST-SUFFIX,claude.site,policy
+HOST-SUFFIX,claudeacademy.com,policy
+HOST-SUFFIX,claudemcpclient.com,policy
+HOST-SUFFIX,claudemcpcontent.com,policy
+HOST-SUFFIX,claudepages.dev,policy
+HOST-SUFFIX,claudeusercontent.com,policy
 HOST-SUFFIX,clipdrop.co,policy
 HOST-SUFFIX,cloudcode-pa.googleapis.com,policy
+HOST-SUFFIX,cursor.com,policy
 HOST-SUFFIX,cursor.sh,policy
 HOST-SUFFIX,deepmind.com,policy
 HOST-SUFFIX,deepmind.google,policy
 HOST-SUFFIX,dify.ai,policy
+HOST-SUFFIX,elevenlabs.io,policy
 HOST-SUFFIX,g.ai,policy
 HOST-SUFFIX,geller-pa.googleapis.com,policy
 HOST-SUFFIX,gemini.google,policy
@@ -50,20 +69,29 @@ HOST-SUFFIX,generativelanguage.googleapis.com,policy
 HOST-SUFFIX,grok.com,policy
 HOST-SUFFIX,groq.com,policy
 HOST-SUFFIX,host.livekit.cloud,policy
+HOST-SUFFIX,huggingface.co,policy
 HOST-SUFFIX,jasper.ai,policy
 HOST-SUFFIX,makersuite.google.com,policy
 HOST-SUFFIX,meta.ai,policy
+HOST-SUFFIX,midjourney.com,policy
+HOST-SUFFIX,modelcontextprotocol.com,policy
+HOST-SUFFIX,modelcontextprotocol.io,policy
+HOST-SUFFIX,modelcontextprotocol.net,policy
+HOST-SUFFIX,modelcontextprotocol.org,policy
 HOST-SUFFIX,notebooklm.google,policy
 HOST-SUFFIX,notebooklm.google.com,policy
 HOST-SUFFIX,oaistatic.com,policy
+HOST-SUFFIX,oaistatsig.com,policy
 HOST-SUFFIX,oaiusercontent.com,policy
 HOST-SUFFIX,openart.ai,policy
 HOST-SUFFIX,opencode.ai,policy
 HOST-SUFFIX,perplexity.ai,policy
 HOST-SUFFIX,poe.com,policy
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,policy
+HOST-SUFFIX,replicate.com,policy
 HOST-SUFFIX,sora.com,policy
 HOST-SUFFIX,turn.livekit.cloud,policy
 HOST-SUFFIX,x.ai,policy
 HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com,policy
 HOST-KEYWORD,openai,policy
+IP-CIDR,160.79.104.0/21,policy

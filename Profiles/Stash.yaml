@@ -226,6 +226,12 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Spotify-ip.conf
     interval: 86400
+  AI_ip:
+    type: http
+    behavior: ipcidr
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/AI-ip.conf
+    interval: 86400
   Google_ip:
     type: http
     behavior: ipcidr
@@ -284,6 +290,7 @@ rules:
   - RULE-SET,Telegram_ip,Telegram,no-resolve
   - RULE-SET,Netflix_ip,JP,no-resolve
   - RULE-SET,Spotify_ip,HK,no-resolve
+  - RULE-SET,AI_ip,AI,no-resolve
   - RULE-SET,Google_ip,Google,no-resolve
   - RULE-SET,china_ip,DIRECT,no-resolve
   - RULE-SET,lan_ip,DIRECT,no-resolve

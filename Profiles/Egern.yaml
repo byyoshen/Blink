@@ -272,6 +272,9 @@ rules:
     match: https://raw.githubusercontent.com/byyoshen/Blink/main/Egern/Spotify-ip.conf
     policy: HK
 - rule_set:
+    match: https://raw.githubusercontent.com/byyoshen/Blink/main/Egern/AI-ip.conf
+    policy: AI
+- rule_set:
     match: https://raw.githubusercontent.com/byyoshen/Blink/main/Egern/Google-ip.conf
     policy: Google
 - rule_set:

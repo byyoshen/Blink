@@ -3,9 +3,9 @@
     "AI": {
       "canonical": {
         "denied_includes": [],
-        "input_rules": 64,
-        "rules": 64,
-        "sha256": "e7240411ebb03fa474385e550f39c7c0bdfcf822bef11ce2bd7dfb1a7ba48928",
+        "input_rules": 92,
+        "rules": 92,
+        "sha256": "2e498598d930b73111d15c3065bb88ffa91e9b9890c3766ffdf8a52bb23d7e91",
         "skipped_attributes": 0,
         "skipped_excluded": [
           "URL-REGEX,https://www\\.google\\.com/.*continue=https://gemini\\.google\\.com.+"
@@ -13,7 +13,11 @@
         "views": [
           {
             "name": "nonip",
-            "rules": 64
+            "rules": 91
+          },
+          {
+            "name": "ip",
+            "rules": 1
           }
         ]
       },
@@ -21,38 +25,38 @@
         "egern": {
           "dropped": [],
           "path": "Egern/AI.yaml",
-          "rules": 64,
-          "sha256": "9ef5f0548d386c43df4a4ceb129f3b82d4ebda3ff3a6c715b7e3e16cc444eeec"
+          "rules": 92,
+          "sha256": "0c0f2a45ba324b3c1ddbae0d1d3590c2616d6009e8ef265c49afcdc6b6369124"
         },
         "loon": {
           "dropped": [],
           "path": "Loon/AI.list",
-          "rules": 64,
-          "sha256": "64431f23175739182ac0133a6000674dfdd5d3ebfd4ca55809f06d13fbcc83bc"
+          "rules": 92,
+          "sha256": "d5bf33d5219c1a6177a28f7b64a8505cd11839b064df1be6b831343d7cd814b9"
         },
         "quantumultx": {
           "dropped": [],
           "path": "QuantumultX/AI.list",
-          "rules": 64,
-          "sha256": "b831db0aa5cf660a99c2ee6811bf3f2cf358a5c33e570e20dd782d449c92aa50"
+          "rules": 92,
+          "sha256": "450372893cd9a2e1a818260920c8f4aa871341530e189efa6e54ba68008f4186"
         },
         "shadowrocket": {
           "dropped": [],
           "path": "Shadowrocket/AI.list",
-          "rules": 64,
-          "sha256": "30acf3ead2737a343e750dae5d77d4a53db59d9224df230be6145bfc41de0188"
+          "rules": 92,
+          "sha256": "a3df253003380c93c22486691b487f771e5b45f1adc4a593fc79249b4f487a5c"
         },
         "stash": {
           "dropped": [],
           "path": "Stash/AI.list",
-          "rules": 64,
-          "sha256": "9d809d18d031ce96e035ec52dc7bfbdaa0945fdf1023dac8066d763ccd13ef93"
+          "rules": 92,
+          "sha256": "f90944523d84e69447df588eb67a2fbf5de4b5703080510e8ac841196a87a679"
         },
         "surge": {
           "dropped": [],
           "path": "Surge/AI.list",
-          "rules": 64,
-          "sha256": "652715b3ac982b3faff1f3d393b2215aaf9ae8c5724d2c9984d4175db43a2fe0"
+          "rules": 92,
+          "sha256": "1a76537335b591fcc97cb88255cfe000a690adce9502ca4ee744d5a6c6b22fa5"
         }
       },
       "sources": [
@@ -68,58 +72,94 @@
         }
       ],
       "supplement": {
-        "bytes": 443,
-        "lines": 9,
+        "bytes": 1923,
+        "lines": 49,
         "path": "engine/sources/supplement/AI.list",
-        "sha256": "0e8fedd7245d9300a5b29ec125481ff51cb40b01ece047a1853c6bf4373305ae"
+        "sha256": "97d179962542785950bf3da8f9b2946a8c5e5ab5b34b342c0f71d87cf1fff5db"
       },
       "views": {
         "egern": {
+          "ip": {
+            "dropped": [],
+            "path": "Egern/AI-ip.conf",
+            "rules": 1,
+            "sha256": "832c5fdeef8357f153e9be6c645d0bc756f46acc18553171d155234c68df2380"
+          },
           "nonip": {
             "dropped": [],
             "path": "Egern/AI-nonip.conf",
-            "rules": 64,
-            "sha256": "b749e7bb927b7670eef8a023c367e5208dd0c89859d161fe178304a284649030"
+            "rules": 91,
+            "sha256": "c856ab9c8eb05b5c069163bbcb41c58983f0aab54e76e6cec58ed2c4b17b015b"
           }
         },
         "loon": {
+          "ip": {
+            "dropped": [],
+            "path": "Loon/AI-ip.conf",
+            "rules": 1,
+            "sha256": "fd3cdaf8d7bb712fcb67c38a9b7121c4174596800713d656258c50caf198b2e8"
+          },
           "nonip": {
             "dropped": [],
             "path": "Loon/AI-nonip.conf",
-            "rules": 64,
-            "sha256": "20d10dcf6b339432a27be2af408059294aac57d5734a6e9e3ca77f54431ab989"
+            "rules": 91,
+            "sha256": "0c3ee0a8cb43e8a51c1f277032050d74c9619286031a83fadfe0657c1aa8d0b9"
           }
         },
         "quantumultx": {
+          "ip": {
+            "dropped": [],
+            "path": "QuantumultX/AI-ip.conf",
+            "rules": 1,
+            "sha256": "731e92b0fef1daf93263bdeebac9e5482ff7088acdcbf670488d82adf943c9ba"
+          },
           "nonip": {
             "dropped": [],
             "path": "QuantumultX/AI-nonip.conf",
-            "rules": 64,
-            "sha256": "44c8c524fe05172d004c6557e9c1c1d6f23f1ab3ea9ec1846763ef4d6184f844"
+            "rules": 91,
+            "sha256": "f8f1917f0a9dcca3bc2a135bf4feddbe73f82647241bffaa15a6bdcd713515fa"
           }
         },
         "shadowrocket": {
+          "ip": {
+            "dropped": [],
+            "path": "Shadowrocket/AI-ip.conf",
+            "rules": 1,
+            "sha256": "2be08ad1225728144a032349878efb616bb8d5e162baae8d75d9571c041e14c7"
+          },
           "nonip": {
             "dropped": [],
             "path": "Shadowrocket/AI-nonip.conf",
-            "rules": 64,
-            "sha256": "dc252bac3131c79ab209fdf7d26e4cbb75b748f181148b62c481f17071ad9b4b"
+            "rules": 91,
+            "sha256": "3bb3b8ead54ff2ee281a056a7c0efc284e46c69de1e5ce79b961fa579ba91787"
           }
         },
         "stash": {
+          "ip": {
+            "dropped": [],
+            "path": "Stash/AI-ip.conf",
+            "rules": 1,
+            "sha256": "4bd0a5900f35d454852fbb04b0aac5f36dc0ab0412982fc68ff7419911a3f25e"
+          },
           "nonip": {
             "dropped": [],
             "path": "Stash/AI-nonip.conf",
-            "rules": 64,
-            "sha256": "9c3e61fb824e57d8759b4f57ef87a2df9b848eb65056139b6ad530cb52cfc85d"
+            "rules": 91,
+            "sha256": "8b4fbe45200b424b337b2ad9c80fc1d3a0e875b747cd8c6a77d76ec9cc3e8545"
           }
         },
         "surge": {
+          "ip": {
+            "dropped": [],
+            "path": "Surge/AI-ip.conf",
+            "rules": 1,
+            "sha256": "07171334ddda6adf8d687c4b8e70bb418768792a2a0e0f04a2acc8259d6eb983"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/AI-nonip.conf",
-            "rules": 64,
-            "sha256": "6ad308b253adea3f1e34c5c441359e4190819ace65dba3b0bddc1467968fe9fa"
+            "rules": 91,
+            "sha256": "94d8a6ff0d5e54deedb08701d6ea1b0f1b88f5760f48b68b0feb881d4939fe1d"
           }
         }
       }
@@ -396,6 +436,128 @@
             "path": "Surge/AWSConsole-domainset.conf",
             "rules": 49,
             "sha256": "42cd6d4de860a2b0731e45e1636577531e51598f2186d062f8716d72ce6248de"
+          }
+        }
+      }
+    },
+    "AppleIntelligence": {
+      "canonical": {
+        "denied_includes": [],
+        "input_rules": 21,
+        "rules": 21,
+        "sha256": "96bb09456765d12506d2ef00bd40860ebd5ce58ee9aa77a9307a225262513ff5",
+        "skipped_attributes": 0,
+        "skipped_excluded": [],
+        "views": [
+          {
+            "name": "domainset",
+            "rules": 21
+          }
+        ]
+      },
+      "outputs": {
+        "egern": {
+          "dropped": [],
+          "path": "Egern/AppleIntelligence.yaml",
+          "rules": 21,
+          "sha256": "85d4103a3c2b113529f2efb2e4c815451f87067a933420aa7fb81805fefff37e"
+        },
+        "loon": {
+          "dropped": [],
+          "path": "Loon/AppleIntelligence.list",
+          "rules": 21,
+          "sha256": "21d9da713dc883435c3d9f88ac8cf50ec7b6df54dce71ef0edf4c347f5582729"
+        },
+        "quantumultx": {
+          "dropped": [],
+          "path": "QuantumultX/AppleIntelligence.list",
+          "rules": 21,
+          "sha256": "50f0d0759bc0f9d2981dad10f6771d7d3aca2c40cb50b2dbdfa492b2fbeafbd8"
+        },
+        "shadowrocket": {
+          "dropped": [],
+          "path": "Shadowrocket/AppleIntelligence.list",
+          "rules": 21,
+          "sha256": "861c87c4a06ae0ff0cc985af125945d461e33651bbfd68147dadb55cf4a8f1d4"
+        },
+        "stash": {
+          "dropped": [],
+          "path": "Stash/AppleIntelligence.list",
+          "rules": 21,
+          "sha256": "9219fc7716ec4d4058feeb3add1f5e9ca3f34dc3f82e97bb714a22085f13a699"
+        },
+        "surge": {
+          "dropped": [],
+          "path": "Surge/AppleIntelligence.list",
+          "rules": 21,
+          "sha256": "e225fe1247590d254debdd5b9e659595e78817990f8ddd68aa489935395a5139"
+        }
+      },
+      "sources": [
+        {
+          "author": "v2fly",
+          "bytes": 458,
+          "format": "v2fly-domain-list",
+          "lines": 12,
+          "name": "v2fly-domain-list-community",
+          "role": "primary",
+          "text_sha256": "3842f2911d3c4ca2e931a1bab6e1b8ce8d574b874c997656f6cc0de210393666",
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/apple-intelligence"
+        }
+      ],
+      "supplement": {
+        "bytes": 967,
+        "lines": 21,
+        "path": "engine/sources/supplement/AppleIntelligence.list",
+        "sha256": "d986b9c2d1ec9230e42e705cc8b039dc1d9eb60bf7647bdfc39a02981dfd0313"
+      },
+      "views": {
+        "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/AppleIntelligence-domainset.conf",
+            "rules": 21,
+            "sha256": "224dfa3c47ac02f7996a21c58b3a0cb847a5df63a0b0e3e340278d9f83a1d01d"
+          }
+        },
+        "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/AppleIntelligence-domainset.conf",
+            "rules": 21,
+            "sha256": "d307ab9ceb9e6f1c219cd6ac1e07bbf807a401d75ff9f59d2f81ab082fbf3910"
+          }
+        },
+        "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/AppleIntelligence-domainset.conf",
+            "rules": 21,
+            "sha256": "994fad2d01d988b001a8de43b24568b0ded8bd7b938ef6da75ffb81b7a5a9ff1"
+          }
+        },
+        "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/AppleIntelligence-domainset.conf",
+            "rules": 21,
+            "sha256": "ddc3f9b0d773cc6554e9a2d26ebdef187a3087cbcc82376708b808e96ed8ad47"
+          }
+        },
+        "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/AppleIntelligence-domainset.conf",
+            "rules": 21,
+            "sha256": "886ca7e1da17372f96fd9bddd2446f52144ef6bd88ac479f9c0eb0e4fcda6367"
+          }
+        },
+        "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/AppleIntelligence-domainset.conf",
+            "rules": 21,
+            "sha256": "79ee2512673e74f5d028f02c0178d186ee546fe8a81f795a05cadbc04a664b4a"
           }
         }
       }
@@ -4222,6 +4384,6 @@
   "schema_version": 1,
   "source_definition": {
     "path": "engine/sources/apps.yaml",
-    "sha256": "1da5adaaac88ae037af38e7091b7bfffc036c98204361d103bc826a8f0aa2010"
+    "sha256": "5b38e358a5b2a4414ad618caae8b008b6cf06634e54ed4fa30e615eedf00036a"
   }
 }

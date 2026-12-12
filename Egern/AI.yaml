@@ -1,14 +1,18 @@
 # Blink Canonical Rules
 # App: AI | Client: egern | View: full
-# Stats: Emitted=64 | Dropped=0
+# Stats: Emitted=92 | Dropped=0
 # Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
+no_resolve: true
 domain_set:
 - ai.google.dev
 - aicode.googleapis.com
 - aida.googleapis.com
 - aisandbox-pa.googleapis.com
 - alkalicore-pa.clients6.google.com
+- ant.dev
+- anthropic.com.cdn.cloudflare.net
+- anthropic.team
 - antigravity-unleash.goog
 - antigravity.google
 - api.github.com
@@ -16,6 +20,8 @@ domain_set:
 - bridge.claudeusercontent.com
 - claude.site
 - cloud.zed.dev
+- colab.research.google.com
+- copilot.microsoft.com
 - daily-cloudcode-pa.googleapis.com
 - daily-cloudcode-pa.sandbox.googleapis.com
 - file.oaiusercontent.com
@@ -23,6 +29,7 @@ domain_set:
 - jules.google.com
 - openrouter.ai
 - robinfrontend-pa.googleapis.com
+- servd-anthropic-website.b-cdn.net
 - server.codeium.com
 - server.self-serve.windsurf.com
 domain_keyword_set:
@@ -32,6 +39,8 @@ domain_suffix_set:
 - ai.com
 - aistudio.google.com
 - anthropic.com
+- anthropic.com.cn
+- antspace.dev
 - bard.google.com
 - chat.com
 - chatgpt.com
@@ -39,13 +48,24 @@ domain_suffix_set:
 - chatgpt.site
 - clau.de
 - claude.ai
+- claude.app
 - claude.com
+- claude.dev
+- claude.new
+- claude.site
+- claudeacademy.com
+- claudemcpclient.com
+- claudemcpcontent.com
+- claudepages.dev
+- claudeusercontent.com
 - clipdrop.co
 - cloudcode-pa.googleapis.com
+- cursor.com
 - cursor.sh
 - deepmind.com
 - deepmind.google
 - dify.ai
+- elevenlabs.io
 - g.ai
 - geller-pa.googleapis.com
 - gemini.google
@@ -55,18 +75,28 @@ domain_suffix_set:
 - grok.com
 - groq.com
 - host.livekit.cloud
+- huggingface.co
 - jasper.ai
 - makersuite.google.com
 - meta.ai
+- midjourney.com
+- modelcontextprotocol.com
+- modelcontextprotocol.io
+- modelcontextprotocol.net
+- modelcontextprotocol.org
 - notebooklm.google
 - notebooklm.google.com
 - oaistatic.com
+- oaistatsig.com
 - oaiusercontent.com
 - openart.ai
 - opencode.ai
 - perplexity.ai
 - poe.com
 - proactivebackend-pa.googleapis.com
+- replicate.com
 - sora.com
 - turn.livekit.cloud
 - x.ai
+ip_cidr_set:
+- 160.79.104.0/21

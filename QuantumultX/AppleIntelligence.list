@@ -1,0 +1,26 @@
+# Blink Canonical Rules
+# App: AppleIntelligence | Client: quantumultx | View: full
+# Stats: Emitted=21 | Dropped=0
+# Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
+
+HOST,apple-carry-relay.cloudflare.com,policy
+HOST,apple-relay.apple.com,policy
+HOST,apple-relay.cloudflare.com,policy
+HOST,apple-relay.fastly-edge.com,policy
+HOST,apple-relay.mask.apple-dns.net,policy
+HOST,gspe1-ssl.ls.apple.com,policy
+HOST,mask-t.apple-dns.net,policy
+HOST,mask.apple-dns.net,policy
+HOST,ropes.apple.com,policy
+HOST-SUFFIX,app.apple.com,policy
+HOST-SUFFIX,apple-relay.akamaized.net,policy
+HOST-SUFFIX,apple-relay.apple.com,policy
+HOST-SUFFIX,apple-relay.cloudflare.com,policy
+HOST-SUFFIX,apple-relay.fastly-edge.com,policy
+HOST-SUFFIX,apple-relay.mask.apple-dns.net,policy
+HOST-SUFFIX,cp4.cloudflare.com,policy
+HOST-SUFFIX,issuer.apple.com,policy
+HOST-SUFFIX,mask-api.fe.apple-dns.net,policy
+HOST-SUFFIX,mask-api.icloud.com,policy
+HOST-SUFFIX,mask-h2.icloud.com,policy
+HOST-SUFFIX,mask.icloud.com,policy
