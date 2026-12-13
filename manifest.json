@@ -440,128 +440,6 @@
         }
       }
     },
-    "AppleIntelligence": {
-      "canonical": {
-        "denied_includes": [],
-        "input_rules": 21,
-        "rules": 21,
-        "sha256": "96bb09456765d12506d2ef00bd40860ebd5ce58ee9aa77a9307a225262513ff5",
-        "skipped_attributes": 0,
-        "skipped_excluded": [],
-        "views": [
-          {
-            "name": "domainset",
-            "rules": 21
-          }
-        ]
-      },
-      "outputs": {
-        "egern": {
-          "dropped": [],
-          "path": "Egern/AppleIntelligence.yaml",
-          "rules": 21,
-          "sha256": "85d4103a3c2b113529f2efb2e4c815451f87067a933420aa7fb81805fefff37e"
-        },
-        "loon": {
-          "dropped": [],
-          "path": "Loon/AppleIntelligence.list",
-          "rules": 21,
-          "sha256": "21d9da713dc883435c3d9f88ac8cf50ec7b6df54dce71ef0edf4c347f5582729"
-        },
-        "quantumultx": {
-          "dropped": [],
-          "path": "QuantumultX/AppleIntelligence.list",
-          "rules": 21,
-          "sha256": "50f0d0759bc0f9d2981dad10f6771d7d3aca2c40cb50b2dbdfa492b2fbeafbd8"
-        },
-        "shadowrocket": {
-          "dropped": [],
-          "path": "Shadowrocket/AppleIntelligence.list",
-          "rules": 21,
-          "sha256": "861c87c4a06ae0ff0cc985af125945d461e33651bbfd68147dadb55cf4a8f1d4"
-        },
-        "stash": {
-          "dropped": [],
-          "path": "Stash/AppleIntelligence.list",
-          "rules": 21,
-          "sha256": "9219fc7716ec4d4058feeb3add1f5e9ca3f34dc3f82e97bb714a22085f13a699"
-        },
-        "surge": {
-          "dropped": [],
-          "path": "Surge/AppleIntelligence.list",
-          "rules": 21,
-          "sha256": "e225fe1247590d254debdd5b9e659595e78817990f8ddd68aa489935395a5139"
-        }
-      },
-      "sources": [
-        {
-          "author": "v2fly",
-          "bytes": 458,
-          "format": "v2fly-domain-list",
-          "lines": 12,
-          "name": "v2fly-domain-list-community",
-          "role": "primary",
-          "text_sha256": "3842f2911d3c4ca2e931a1bab6e1b8ce8d574b874c997656f6cc0de210393666",
-          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/apple-intelligence"
-        }
-      ],
-      "supplement": {
-        "bytes": 967,
-        "lines": 21,
-        "path": "engine/sources/supplement/AppleIntelligence.list",
-        "sha256": "d986b9c2d1ec9230e42e705cc8b039dc1d9eb60bf7647bdfc39a02981dfd0313"
-      },
-      "views": {
-        "egern": {
-          "domainset": {
-            "dropped": [],
-            "path": "Egern/AppleIntelligence-domainset.conf",
-            "rules": 21,
-            "sha256": "224dfa3c47ac02f7996a21c58b3a0cb847a5df63a0b0e3e340278d9f83a1d01d"
-          }
-        },
-        "loon": {
-          "domainset": {
-            "dropped": [],
-            "path": "Loon/AppleIntelligence-domainset.conf",
-            "rules": 21,
-            "sha256": "d307ab9ceb9e6f1c219cd6ac1e07bbf807a401d75ff9f59d2f81ab082fbf3910"
-          }
-        },
-        "quantumultx": {
-          "domainset": {
-            "dropped": [],
-            "path": "QuantumultX/AppleIntelligence-domainset.conf",
-            "rules": 21,
-            "sha256": "994fad2d01d988b001a8de43b24568b0ded8bd7b938ef6da75ffb81b7a5a9ff1"
-          }
-        },
-        "shadowrocket": {
-          "domainset": {
-            "dropped": [],
-            "path": "Shadowrocket/AppleIntelligence-domainset.conf",
-            "rules": 21,
-            "sha256": "ddc3f9b0d773cc6554e9a2d26ebdef187a3087cbcc82376708b808e96ed8ad47"
-          }
-        },
-        "stash": {
-          "domainset": {
-            "dropped": [],
-            "path": "Stash/AppleIntelligence-domainset.conf",
-            "rules": 21,
-            "sha256": "886ca7e1da17372f96fd9bddd2446f52144ef6bd88ac479f9c0eb0e4fcda6367"
-          }
-        },
-        "surge": {
-          "domainset": {
-            "dropped": [],
-            "path": "Surge/AppleIntelligence-domainset.conf",
-            "rules": 21,
-            "sha256": "79ee2512673e74f5d028f02c0178d186ee546fe8a81f795a05cadbc04a664b4a"
-          }
-        }
-      }
-    },
     "Disney": {
       "canonical": {
         "denied_includes": [],
@@ -2740,6 +2618,128 @@
         }
       }
     },
+    "SiriAI": {
+      "canonical": {
+        "denied_includes": [],
+        "input_rules": 21,
+        "rules": 21,
+        "sha256": "96bb09456765d12506d2ef00bd40860ebd5ce58ee9aa77a9307a225262513ff5",
+        "skipped_attributes": 0,
+        "skipped_excluded": [],
+        "views": [
+          {
+            "name": "domainset",
+            "rules": 21
+          }
+        ]
+      },
+      "outputs": {
+        "egern": {
+          "dropped": [],
+          "path": "Egern/SiriAI.yaml",
+          "rules": 21,
+          "sha256": "fb75b297cd6896dfb0fa1043ccaaf4f3c4d1e41cc23f7bd8ce5bb0a9b7a737bc"
+        },
+        "loon": {
+          "dropped": [],
+          "path": "Loon/SiriAI.list",
+          "rules": 21,
+          "sha256": "473f5e47f0e4f9e8f254ae32aa454b253b33897ef318230b2231b85488c41965"
+        },
+        "quantumultx": {
+          "dropped": [],
+          "path": "QuantumultX/SiriAI.list",
+          "rules": 21,
+          "sha256": "f361cfd2b0413fbed1a696b426b7204222155fd570996a1ce657ba47a009cb5c"
+        },
+        "shadowrocket": {
+          "dropped": [],
+          "path": "Shadowrocket/SiriAI.list",
+          "rules": 21,
+          "sha256": "a1847d36a61b668897312535d8dc55eb07b835130441cf6f08d2b711c4706ecc"
+        },
+        "stash": {
+          "dropped": [],
+          "path": "Stash/SiriAI.list",
+          "rules": 21,
+          "sha256": "d42a027d867008c63b119517a162d0b56cef0cd39510154733cf9e2401ffa426"
+        },
+        "surge": {
+          "dropped": [],
+          "path": "Surge/SiriAI.list",
+          "rules": 21,
+          "sha256": "8248b7f5e55a57b0431d70d84e4e377447c9186444c4c48812ff69990d38a66c"
+        }
+      },
+      "sources": [
+        {
+          "author": "v2fly",
+          "bytes": 458,
+          "format": "v2fly-domain-list",
+          "lines": 12,
+          "name": "v2fly-domain-list-community",
+          "role": "primary",
+          "text_sha256": "3842f2911d3c4ca2e931a1bab6e1b8ce8d574b874c997656f6cc0de210393666",
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/apple-intelligence"
+        }
+      ],
+      "supplement": {
+        "bytes": 1041,
+        "lines": 21,
+        "path": "engine/sources/supplement/SiriAI.list",
+        "sha256": "2780904916b173e1249541f63be6fba1607f29b226fe260ff2f04487ba67fa36"
+      },
+      "views": {
+        "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/SiriAI-domainset.conf",
+            "rules": 21,
+            "sha256": "ffe4abf6c312e683ba1174f14c09717ab05d5a9be2b7ca56f6913b0191cdada4"
+          }
+        },
+        "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/SiriAI-domainset.conf",
+            "rules": 21,
+            "sha256": "2ee0ee0ab89a4a0bc879f904dea5759e6d0e2c11584c05c0710bb2d0658ea77b"
+          }
+        },
+        "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/SiriAI-domainset.conf",
+            "rules": 21,
+            "sha256": "d3e0d707b82fa48e488a651063af2535d81685ba0a70f16070919f5b15c0ad80"
+          }
+        },
+        "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/SiriAI-domainset.conf",
+            "rules": 21,
+            "sha256": "cbfa054365d26c406604ec30b1e145e301d66f20b134e620d9cfd8b4a6cd007c"
+          }
+        },
+        "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/SiriAI-domainset.conf",
+            "rules": 21,
+            "sha256": "bb06196076abf9b8019a47e37033378133d21865a5ec51d25c0b39db8dd41eba"
+          }
+        },
+        "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/SiriAI-domainset.conf",
+            "rules": 21,
+            "sha256": "223d891dac233ef03339b5ff1e05805db1f2d05bb21f509f9634a12cb1090290"
+          }
+        }
+      }
+    },
     "Spotify": {
       "canonical": {
         "denied_includes": [],
@@ -4384,6 +4384,6 @@
   "schema_version": 1,
   "source_definition": {
     "path": "engine/sources/apps.yaml",
-    "sha256": "5b38e358a5b2a4414ad618caae8b008b6cf06634e54ed4fa30e615eedf00036a"
+    "sha256": "f943a5e1294ba84edbd726a862d9c37e82778a4aeffe79517c460a149c354780"
   }
 }
