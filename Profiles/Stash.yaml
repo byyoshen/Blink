@@ -34,21 +34,21 @@ proxy-providers:
 
 proxy-groups:
   - {name: Sub, type: select, use: [Sub]}
-  - {name: Proxy, type: select, proxies: [HK,TW,JP,US,SG,Final]}
+  - {name: Proxy, type: select, proxies: [HK,TW,JP,US,SG,Auto,Final]}
   - {name: Final, type: select, proxies: [HK,TW,JP,US,SG,Auto,Sub,DIRECT]}
-  - {name: Telegram, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: X, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: Instagram, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: YouTube, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: AI, type: select, proxies: [HK,TW,JP,US,Final]}
-  - {name: Google, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: GitHub, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: Finance, type: select, proxies: [HK,TW,JP,US,SG,Final]}
-  - {name: HK, type: select, use: [Sub], filter: '(?i)(香港|🇭🇰|Hong\s*Kong|HongKong|HKG|(?:^|[^A-Za-z])HK(?:G)?(?:[^A-Za-z]|$))', include-all: true}
-  - {name: TW, type: select, use: [Sub], filter: '(?i)(台湾|台灣|臺灣|🇹🇼|台北|臺北|新北|台中|臺中|高雄|Taiwan|Taipei|Kaohsiung|TWN|(?:^|[^A-Za-z])TW(?:N)?(?:[^A-Za-z]|$))', include-all: true}
-  - {name: JP, type: select, use: [Sub], filter: '(?i)(日本|🇯🇵|东京|東京|大阪|Japan|Tokyo|Osaka|Sakura|SoftBank|JPN|(?:^|[^A-Za-z])JP(?:N)?(?:[^A-Za-z]|$))', include-all: true}
-  - {name: US, type: select, use: [Sub], filter: '(?i)(美国|美國|🇺🇸|洛杉矶|洛杉磯|圣何塞|聖荷西|硅谷|矽谷|西雅图|西雅圖|芝加哥|纽约|紐約|United\s*States|Los\s*Angeles|San\s*Jose|Silicon\s*Valley|Seattle|Chicago|New\s*York|USA|US\s*Premium|(?:^|[^A-Za-z])US(?:A)?(?:[^A-Za-z]|$))', include-all: true}
-  - {name: SG, type: select, use: [Sub], filter: '(?i)(新加坡|狮城|獅城|🇸🇬|Singapore|SGP|SGGS|(?:^|[^A-Za-z])SG(?:P)?(?:[^A-Za-z]|$))', include-all: true}
+  - {name: Telegram, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: X, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: Instagram, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: YouTube, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: AI, type: select, proxies: [US,JP,TW,SG,Final]}
+  - {name: Google, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: GitHub, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: Finance, type: select, proxies: [Proxy,HK,TW,JP,US,SG,Final]}
+  - {name: HK, type: url-test, use: [Sub], filter: '(?i)(香港|🇭🇰|Hong\s*Kong|HongKong|HKG|(?:^|[^A-Za-z])HK(?:G)?(?:[^A-Za-z]|$))', include-all: true, url: http://latency-test.skk.moe/endpoint, interval: 600, tolerance: 80}
+  - {name: TW, type: url-test, use: [Sub], filter: '(?i)(台湾|台灣|臺灣|🇹🇼|台北|臺北|新北|台中|臺中|高雄|Taiwan|Taipei|Kaohsiung|TWN|(?:^|[^A-Za-z])TW(?:N)?(?:[^A-Za-z]|$))', include-all: true, url: http://latency-test.skk.moe/endpoint, interval: 600, tolerance: 80}
+  - {name: JP, type: url-test, use: [Sub], filter: '(?i)(日本|🇯🇵|东京|東京|大阪|Japan|Tokyo|Osaka|Sakura|SoftBank|JPN|(?:^|[^A-Za-z])JP(?:N)?(?:[^A-Za-z]|$))', include-all: true, url: http://latency-test.skk.moe/endpoint, interval: 600, tolerance: 80}
+  - {name: US, type: url-test, use: [Sub], filter: '(?i)(美国|美國|🇺🇸|洛杉矶|洛杉磯|圣何塞|聖荷西|硅谷|矽谷|西雅图|西雅圖|芝加哥|纽约|紐約|United\s*States|Los\s*Angeles|San\s*Jose|Silicon\s*Valley|Seattle|Chicago|New\s*York|USA|US\s*Premium|(?:^|[^A-Za-z])US(?:A)?(?:[^A-Za-z]|$))', include-all: true, url: http://latency-test.skk.moe/endpoint, interval: 600, tolerance: 80}
+  - {name: SG, type: url-test, use: [Sub], filter: '(?i)(新加坡|狮城|獅城|🇸🇬|Singapore|SGP|SGGS|(?:^|[^A-Za-z])SG(?:P)?(?:[^A-Za-z]|$))', include-all: true, url: http://latency-test.skk.moe/endpoint, interval: 600, tolerance: 80}
   - {name: Auto, type: url-test, proxies: [HK,TW,JP,US,SG], url: http://latency-test.skk.moe/endpoint, interval: 600, tolerance: 80}
 
 rule-providers:
@@ -64,35 +64,23 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list
     interval: 86400
-  apple_music:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AppleMusic.list
-    interval: 86400
-  apple_cn:
-    type: http
-    behavior: classical
-    format: text
-    url: https://ruleset.skk.moe/List/non_ip/apple_cn.conf
-    interval: 86400
-  apple:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Apple.list
-    interval: 86400
-  wechat:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/WeChat.list
-    interval: 86400
   DouYin_domainset:
     type: http
     behavior: domain
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/DouYin-domainset.conf
+    interval: 86400
+  SiriAI_domainset:
+    type: http
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/SiriAI-domainset.conf
+    interval: 86400
+  AI_nonip:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/AI-nonip.conf
     interval: 86400
   YouTube_nonip:
     type: http
@@ -124,6 +112,12 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Telegram-domainset.conf
     interval: 86400
+  Discord_domainset:
+    type: http
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Discord-domainset.conf
+    interval: 86400
   Netflix_nonip:
     type: http
     behavior: classical
@@ -148,17 +142,23 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Steam-domainset.conf
     interval: 86400
-  AI_nonip:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/AI-nonip.conf
-    interval: 86400
   OKX_domainset:
     type: http
     behavior: domain
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/OKX-domainset.conf
+    interval: 86400
+  Binance_domainset:
+    type: http
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Binance-domainset.conf
+    interval: 86400
+  Bybit_domainset:
+    type: http
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Bybit-domainset.conf
     interval: 86400
   PayPal_nonip:
     type: http
@@ -190,6 +190,30 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Google-nonip.conf
     interval: 86400
+  apple_music:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AppleMusic.list
+    interval: 86400
+  apple_cn:
+    type: http
+    behavior: classical
+    format: text
+    url: https://ruleset.skk.moe/List/non_ip/apple_cn.conf
+    interval: 86400
+  apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Apple.list
+    interval: 86400
+  wechat:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/WeChat.list
+    interval: 86400
   domestic:
     type: http
     behavior: classical
@@ -201,6 +225,12 @@ rule-providers:
     behavior: classical
     format: text
     url: https://ruleset.skk.moe/List/non_ip/cdn.conf
+    interval: 86400
+  AI_ip:
+    type: http
+    behavior: ipcidr
+    format: text
+    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/AI-ip.conf
     interval: 86400
   X_ip:
     type: http
@@ -226,29 +256,23 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Spotify-ip.conf
     interval: 86400
-  AI_ip:
-    type: http
-    behavior: ipcidr
-    format: text
-    url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/AI-ip.conf
-    interval: 86400
   Google_ip:
     type: http
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/byyoshen/Blink/main/Stash/Google-ip.conf
     interval: 86400
-  china_ip:
-    type: http
-    behavior: classical
-    format: text
-    url: https://ruleset.skk.moe/List/ip/domestic.conf
-    interval: 86400
   lan_ip:
     type: http
     behavior: classical
     format: text
     url: https://ruleset.skk.moe/List/ip/lan.conf
+    interval: 86400
+  china_ip:
+    type: http
+    behavior: classical
+    format: text
+    url: https://ruleset.skk.moe/List/ip/domestic.conf
     interval: 86400
   china_ip2:
     type: http
@@ -262,37 +286,41 @@ rules:
   - RULE-SET,reject,REJECT
   - RULE-SET,tracking,REJECT
   - DST-PORT,123,DIRECT
-  - RULE-SET,apple_music,DIRECT
-  - RULE-SET,apple_cn,DIRECT
-  - DOMAIN-SUFFIX,ls.apple.com,DIRECT
-  - RULE-SET,apple,DIRECT
-  - RULE-SET,wechat,DIRECT
   - RULE-SET,DouYin_domainset,DIRECT
+  - RULE-SET,SiriAI_domainset,AI
+  - RULE-SET,AI_nonip,AI
   - RULE-SET,YouTube_nonip,YouTube
   - RULE-SET,X_domainset,X
   - RULE-SET,Instagram_domainset,Instagram
   - RULE-SET,Threads_domainset,Instagram
   - RULE-SET,Telegram_domainset,Telegram
+  - RULE-SET,Discord_domainset,Proxy
   - RULE-SET,Netflix_nonip,JP
   - RULE-SET,TikTok_nonip,JP
   - RULE-SET,Spotify_nonip,HK
   - RULE-SET,Steam_domainset,Proxy
-  - RULE-SET,AI_nonip,AI
   - RULE-SET,OKX_domainset,Finance
+  - RULE-SET,Binance_domainset,Finance
+  - RULE-SET,Bybit_domainset,Finance
   - RULE-SET,PayPal_nonip,Finance
   - RULE-SET,WhatsApp_domainset,Proxy
   - RULE-SET,LINE_domainset,Proxy
   - RULE-SET,GitHub_domainset,GitHub
   - RULE-SET,Google_nonip,Google
+  - RULE-SET,apple_music,DIRECT
+  - RULE-SET,apple_cn,DIRECT
+  - DOMAIN-SUFFIX,ls.apple.com,DIRECT
+  - RULE-SET,apple,DIRECT
+  - RULE-SET,wechat,DIRECT
   - RULE-SET,domestic,DIRECT
   - RULE-SET,cdn,Proxy
+  - RULE-SET,AI_ip,AI,no-resolve
   - RULE-SET,X_ip,X,no-resolve
   - RULE-SET,Telegram_ip,Telegram,no-resolve
   - RULE-SET,Netflix_ip,JP,no-resolve
   - RULE-SET,Spotify_ip,HK,no-resolve
-  - RULE-SET,AI_ip,AI,no-resolve
   - RULE-SET,Google_ip,Google,no-resolve
-  - RULE-SET,china_ip,DIRECT,no-resolve
   - RULE-SET,lan_ip,DIRECT,no-resolve
-  - RULE-SET,china_ip2,DIRECT,no-resolve
+  - RULE-SET,china_ip,DIRECT,no-resolve
+  - RULE-SET,china_ip2,DIRECT
   - MATCH,Final

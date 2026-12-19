@@ -3,21 +3,25 @@
     "AI": {
       "canonical": {
         "denied_includes": [],
-        "input_rules": 92,
-        "rules": 92,
-        "sha256": "2e498598d930b73111d15c3065bb88ffa91e9b9890c3766ffdf8a52bb23d7e91",
+        "input_rules": 103,
+        "rules": 103,
+        "sha256": "a2cc3fcf628c89ee1b3ac0f1423a2132d9c8684103f35da0332f2357b5695085",
         "skipped_attributes": 0,
         "skipped_excluded": [
           "URL-REGEX,https://www\\.google\\.com/.*continue=https://gemini\\.google\\.com.+"
         ],
         "views": [
           {
+            "name": "domainset",
+            "rules": 98
+          },
+          {
             "name": "nonip",
-            "rules": 91
+            "rules": 100
           },
           {
             "name": "ip",
-            "rules": 1
+            "rules": 3
           }
         ]
       },
@@ -25,38 +29,38 @@
         "egern": {
           "dropped": [],
           "path": "Egern/AI.yaml",
-          "rules": 92,
-          "sha256": "0c0f2a45ba324b3c1ddbae0d1d3590c2616d6009e8ef265c49afcdc6b6369124"
+          "rules": 103,
+          "sha256": "bad0215d35a050da23475c835187e754ceee086b46085a2341721d8b92f8c6a6"
         },
         "loon": {
           "dropped": [],
           "path": "Loon/AI.list",
-          "rules": 92,
-          "sha256": "d5bf33d5219c1a6177a28f7b64a8505cd11839b064df1be6b831343d7cd814b9"
+          "rules": 103,
+          "sha256": "3c8b587a7c78ebca0e6ff5b6789d3bdf4761c49c640d53781524aa92c12e4916"
         },
         "quantumultx": {
           "dropped": [],
           "path": "QuantumultX/AI.list",
-          "rules": 92,
-          "sha256": "450372893cd9a2e1a818260920c8f4aa871341530e189efa6e54ba68008f4186"
+          "rules": 103,
+          "sha256": "8e24b299eabd11e80ab37b9a643b7ad83b4f6307a93da8c2663c67915af81ac1"
         },
         "shadowrocket": {
           "dropped": [],
           "path": "Shadowrocket/AI.list",
-          "rules": 92,
-          "sha256": "a3df253003380c93c22486691b487f771e5b45f1adc4a593fc79249b4f487a5c"
+          "rules": 103,
+          "sha256": "4d55722e02f6a53db28f6dda8e7fbfceec819bed971ff4ef6dcb8c621138582b"
         },
         "stash": {
           "dropped": [],
           "path": "Stash/AI.list",
-          "rules": 92,
-          "sha256": "f90944523d84e69447df588eb67a2fbf5de4b5703080510e8ac841196a87a679"
+          "rules": 103,
+          "sha256": "9a379f4204280e2daa9c7f51833c48d884f6217a499c1dabece05348a249e1f8"
         },
         "surge": {
           "dropped": [],
           "path": "Surge/AI.list",
-          "rules": 92,
-          "sha256": "1a76537335b591fcc97cb88255cfe000a690adce9502ca4ee744d5a6c6b22fa5"
+          "rules": 103,
+          "sha256": "2078a351d882eba33c4c95cd7dc1b76a4e178696c05394a67db59529d92893dd"
         }
       },
       "sources": [
@@ -72,94 +76,130 @@
         }
       ],
       "supplement": {
-        "bytes": 1923,
-        "lines": 49,
+        "bytes": 2384,
+        "lines": 62,
         "path": "engine/sources/supplement/AI.list",
-        "sha256": "97d179962542785950bf3da8f9b2946a8c5e5ab5b34b342c0f71d87cf1fff5db"
+        "sha256": "cf1723fb15a0526b97e92d266b75ee568f3dc77cf0791990c5d002ef3ed3e52f"
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/AI-domainset.conf",
+            "rules": 98,
+            "sha256": "b02030c70e0ef1196a4d8f3e8e1b0896697916a700f1cae3f767023a17bc352c"
+          },
           "ip": {
             "dropped": [],
             "path": "Egern/AI-ip.conf",
-            "rules": 1,
-            "sha256": "832c5fdeef8357f153e9be6c645d0bc756f46acc18553171d155234c68df2380"
+            "rules": 3,
+            "sha256": "8c852e91cbbec2d53ae43d71d21d95e0628a22906ed06401dbc035ddc3113e03"
           },
           "nonip": {
             "dropped": [],
             "path": "Egern/AI-nonip.conf",
-            "rules": 91,
-            "sha256": "c856ab9c8eb05b5c069163bbcb41c58983f0aab54e76e6cec58ed2c4b17b015b"
+            "rules": 100,
+            "sha256": "b4449087f858b1ec6451057e9fbde46a75fc89ee936f1263c5c30149fa9eaddf"
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/AI-domainset.conf",
+            "rules": 98,
+            "sha256": "96d259c37d9ce40cba885523d66d23014bf8b2fe8ef368412f6bdbd56161431f"
+          },
           "ip": {
             "dropped": [],
             "path": "Loon/AI-ip.conf",
-            "rules": 1,
-            "sha256": "fd3cdaf8d7bb712fcb67c38a9b7121c4174596800713d656258c50caf198b2e8"
+            "rules": 3,
+            "sha256": "5213e194eb78cd581ce775aae78a3a97bf3267f159dfa87ba67a9479acc4841d"
           },
           "nonip": {
             "dropped": [],
             "path": "Loon/AI-nonip.conf",
-            "rules": 91,
-            "sha256": "0c3ee0a8cb43e8a51c1f277032050d74c9619286031a83fadfe0657c1aa8d0b9"
+            "rules": 100,
+            "sha256": "b51af3b0cc994bb1c0d40017df8f021a45f456686832dfd5103501f4bbde2e74"
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/AI-domainset.conf",
+            "rules": 98,
+            "sha256": "b227a400184f53b7146c7673cc0171222c8b33a4381bf83a13927608f321bbeb"
+          },
           "ip": {
             "dropped": [],
             "path": "QuantumultX/AI-ip.conf",
-            "rules": 1,
-            "sha256": "731e92b0fef1daf93263bdeebac9e5482ff7088acdcbf670488d82adf943c9ba"
+            "rules": 3,
+            "sha256": "3ce71c4cabca9c92548c02aedb4fc10365738ea8240654db01b7074f2f1ca599"
           },
           "nonip": {
             "dropped": [],
             "path": "QuantumultX/AI-nonip.conf",
-            "rules": 91,
-            "sha256": "f8f1917f0a9dcca3bc2a135bf4feddbe73f82647241bffaa15a6bdcd713515fa"
+            "rules": 100,
+            "sha256": "021d0a8e306bfec1526a219634fc7d26a6dc01393c1aabfe4e5a762e5cfa9d0a"
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/AI-domainset.conf",
+            "rules": 98,
+            "sha256": "3f477092576e17736177d10a3b47345be4bbe332033cfc72a260e09bdafa504d"
+          },
           "ip": {
             "dropped": [],
             "path": "Shadowrocket/AI-ip.conf",
-            "rules": 1,
-            "sha256": "2be08ad1225728144a032349878efb616bb8d5e162baae8d75d9571c041e14c7"
+            "rules": 3,
+            "sha256": "6b8dfdf4b79447b0161d21fddd78093326e6d2455b35ae1b391b3a9ea6f408b3"
           },
           "nonip": {
             "dropped": [],
             "path": "Shadowrocket/AI-nonip.conf",
-            "rules": 91,
-            "sha256": "3bb3b8ead54ff2ee281a056a7c0efc284e46c69de1e5ce79b961fa579ba91787"
+            "rules": 100,
+            "sha256": "dfa4f2eb9d303a9ffa1c53cb5f64a5de83e877395fa7bd6537cfa40c61b37c8f"
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/AI-domainset.conf",
+            "rules": 98,
+            "sha256": "881ccb034ecd7c010ccf35f646f439e839ac86fbb8dd55d85589c74f1c3076d8"
+          },
           "ip": {
             "dropped": [],
             "path": "Stash/AI-ip.conf",
-            "rules": 1,
-            "sha256": "4bd0a5900f35d454852fbb04b0aac5f36dc0ab0412982fc68ff7419911a3f25e"
+            "rules": 3,
+            "sha256": "b65a0155c584cb1a2f50cd9ccefca1df52914653ce5b050d44fd3a4b17ea9c14"
           },
           "nonip": {
             "dropped": [],
             "path": "Stash/AI-nonip.conf",
-            "rules": 91,
-            "sha256": "8b4fbe45200b424b337b2ad9c80fc1d3a0e875b747cd8c6a77d76ec9cc3e8545"
+            "rules": 100,
+            "sha256": "0d3afb7df5c77e548ecca106029e1347c642f3f572cdba8af528b081c032b30a"
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/AI-domainset.conf",
+            "rules": 98,
+            "sha256": "183d73a2c97597bc5032694ccc094a38bcd390fc3203d9fcef36038acc872746"
+          },
           "ip": {
             "dropped": [],
             "path": "Surge/AI-ip.conf",
-            "rules": 1,
-            "sha256": "07171334ddda6adf8d687c4b8e70bb418768792a2a0e0f04a2acc8259d6eb983"
+            "rules": 3,
+            "sha256": "c227bcb9b513ef5cf4ef7a7f8d21d877da3fa26cae15c7a24791fd624e4acd67"
           },
           "nonip": {
             "dropped": [],
             "path": "Surge/AI-nonip.conf",
-            "rules": 91,
-            "sha256": "94d8a6ff0d5e54deedb08701d6ea1b0f1b88f5760f48b68b0feb881d4939fe1d"
+            "rules": 100,
+            "sha256": "637a42f7c181000055010a21d4438bcf275bc93f96b7f55fa1b81edc36f81352"
           }
         }
       }
@@ -440,6 +480,357 @@
         }
       }
     },
+    "Binance": {
+      "canonical": {
+        "denied_includes": [],
+        "input_rules": 45,
+        "rules": 45,
+        "sha256": "2e5ee7f9777e3bd9ea2e5b2657f218b51283852bf515a418e3c9de389cb680a6",
+        "skipped_attributes": 0,
+        "skipped_excluded": [],
+        "views": [
+          {
+            "name": "domainset",
+            "rules": 45
+          }
+        ]
+      },
+      "outputs": {
+        "egern": {
+          "dropped": [],
+          "path": "Egern/Binance.yaml",
+          "rules": 45,
+          "sha256": "5e19b9895722049d806edbbe816ae2ead4680fe5387ea497a3b0b99148c8cbce"
+        },
+        "loon": {
+          "dropped": [],
+          "path": "Loon/Binance.list",
+          "rules": 45,
+          "sha256": "5d105f35ed34cd93e249d70b4dc9db11578c537b682ff63a45736f962e8196f9"
+        },
+        "quantumultx": {
+          "dropped": [],
+          "path": "QuantumultX/Binance.list",
+          "rules": 45,
+          "sha256": "2ab92ddfb19733b1c6a0e17b85f5d15c881db59b8068f8c63ab09b1e82ccc6c4"
+        },
+        "shadowrocket": {
+          "dropped": [],
+          "path": "Shadowrocket/Binance.list",
+          "rules": 45,
+          "sha256": "bc69f95d80bc20d9b1dfcfd2166dc2a0effb9ce01584b007c0e788935cb1d31f"
+        },
+        "stash": {
+          "dropped": [],
+          "path": "Stash/Binance.list",
+          "rules": 45,
+          "sha256": "04e2a3a08945c3d27ff279251afbb60cb5d15c4b3e6d7a49d1edcec21cbac5be"
+        },
+        "surge": {
+          "dropped": [],
+          "path": "Surge/Binance.list",
+          "rules": 45,
+          "sha256": "f3817cb544d540eab73af6515bfc8d822fbf6bdd3a2f1b3c379e4fa237ee8637"
+        }
+      },
+      "sources": [
+        {
+          "author": "v2fly",
+          "bytes": 674,
+          "format": "v2fly-domain-list",
+          "lines": 50,
+          "name": "v2fly-domain-list-community",
+          "role": "primary",
+          "text_sha256": "9e0134ff1d724bbbbc44730cd723b3c6952873aaa65fc2bec6ae8b25b1d70f68",
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/binance"
+        }
+      ],
+      "supplement": null,
+      "views": {
+        "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Binance-domainset.conf",
+            "rules": 45,
+            "sha256": "a292a39deefdd9d2a8eee904f214c04f0156e2c1ba37ccb551d7b3e931d4c946"
+          }
+        },
+        "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Binance-domainset.conf",
+            "rules": 45,
+            "sha256": "da9740cace2e0121ee1f5d09fa476ce479d51f058ce7f29a9a272317a682e097"
+          }
+        },
+        "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Binance-domainset.conf",
+            "rules": 45,
+            "sha256": "011ed04c9bc7bea08a23ee64e4ba29b2f4bdfe5ed6b2c1fbdbd49f440c43d987"
+          }
+        },
+        "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Binance-domainset.conf",
+            "rules": 45,
+            "sha256": "95ec07c5d418456d748594dfbaea13189d200507c631087d91ff42405124fdd2"
+          }
+        },
+        "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Binance-domainset.conf",
+            "rules": 45,
+            "sha256": "0fd6fe61e8533abcf1e06dc7775a0bd88876b1ab4d6157b2296f79d9c0dc8f4c"
+          }
+        },
+        "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Binance-domainset.conf",
+            "rules": 45,
+            "sha256": "3018b62f76aad3c958adbc380fe201836424708f81f1261be5ac551a139f4bd0"
+          }
+        }
+      }
+    },
+    "Bybit": {
+      "canonical": {
+        "denied_includes": [],
+        "input_rules": 20,
+        "rules": 20,
+        "sha256": "4deb5aa4213275c4b738277de4545a70dad5eaf8dd22fcf720f3613a4eed63a1",
+        "skipped_attributes": 2,
+        "skipped_excluded": [],
+        "views": [
+          {
+            "name": "domainset",
+            "rules": 20
+          }
+        ]
+      },
+      "outputs": {
+        "egern": {
+          "dropped": [],
+          "path": "Egern/Bybit.yaml",
+          "rules": 20,
+          "sha256": "8bc2ab4ee028091441b0f67e7c392302e7bdcba7058dafeb196a7c00e775c95c"
+        },
+        "loon": {
+          "dropped": [],
+          "path": "Loon/Bybit.list",
+          "rules": 20,
+          "sha256": "45b57cc42bf224d76f9c81de0651f9a1961ec44063caf500a99aef5e30008469"
+        },
+        "quantumultx": {
+          "dropped": [],
+          "path": "QuantumultX/Bybit.list",
+          "rules": 20,
+          "sha256": "f17a2e4be411cc2cfb5d38b643d9be4a73dfc9708285c5ae87f08a2dd7ae331d"
+        },
+        "shadowrocket": {
+          "dropped": [],
+          "path": "Shadowrocket/Bybit.list",
+          "rules": 20,
+          "sha256": "481b5c9e8ea65375ff6c7f5fe3a643ab5b612c8d425c685608f21956862226e1"
+        },
+        "stash": {
+          "dropped": [],
+          "path": "Stash/Bybit.list",
+          "rules": 20,
+          "sha256": "ffd7d0e174b59e69413bd77f1b8ade6993750d29b5e43768f1ee908edb1a61aa"
+        },
+        "surge": {
+          "dropped": [],
+          "path": "Surge/Bybit.list",
+          "rules": 20,
+          "sha256": "b3efa8a133fc4579c6f89d9f2e1eb445608c3ec10ba63f9ed0d8f921cc170838"
+        }
+      },
+      "sources": [
+        {
+          "author": "v2fly",
+          "bytes": 362,
+          "format": "v2fly-domain-list",
+          "lines": 25,
+          "name": "v2fly-domain-list-community",
+          "role": "primary",
+          "text_sha256": "d4a903ef8742e09fba907fd2379b73c7895d5c28ff462aebc63fe70363446588",
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit"
+        }
+      ],
+      "supplement": null,
+      "views": {
+        "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Bybit-domainset.conf",
+            "rules": 20,
+            "sha256": "02b0779b8b6c887deeb44dafd7f75aab55c9f8f3ffeee4b97bb6d9bfc9eeb45c"
+          }
+        },
+        "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Bybit-domainset.conf",
+            "rules": 20,
+            "sha256": "09a5339560b2adfd4fe5203fde9b9f66d9d06fd724e681a59c178f0959fb6d5d"
+          }
+        },
+        "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Bybit-domainset.conf",
+            "rules": 20,
+            "sha256": "8fba1b8ea07519cceeda843f6242a4bebcf16b9148d9fd18c32884d80e029375"
+          }
+        },
+        "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Bybit-domainset.conf",
+            "rules": 20,
+            "sha256": "dfea4b02e3f632f442411f917af7facf7858c577573d20fb45131450b0ad4d32"
+          }
+        },
+        "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Bybit-domainset.conf",
+            "rules": 20,
+            "sha256": "ecf4a01301b828cdeccf8511abd350c9e7889a3fe115fbdc59bc2255c3ff3fd5"
+          }
+        },
+        "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Bybit-domainset.conf",
+            "rules": 20,
+            "sha256": "e20e0299a5831e8faac38296ac6c848e494aa48e4b38823272762d6c204a0f0c"
+          }
+        }
+      }
+    },
+    "Discord": {
+      "canonical": {
+        "denied_includes": [],
+        "input_rules": 28,
+        "rules": 28,
+        "sha256": "d3768b7881051e33d34c0bd125645a93924f8b261ce032471a35c4a4aa625489",
+        "skipped_attributes": 0,
+        "skipped_excluded": [],
+        "views": [
+          {
+            "name": "domainset",
+            "rules": 28
+          }
+        ]
+      },
+      "outputs": {
+        "egern": {
+          "dropped": [],
+          "path": "Egern/Discord.yaml",
+          "rules": 28,
+          "sha256": "5778555f965ce0ff608833dc15026d35d197d30977f2f4b2b02c3e125b023aa9"
+        },
+        "loon": {
+          "dropped": [],
+          "path": "Loon/Discord.list",
+          "rules": 28,
+          "sha256": "26cdb32e2f005a818cb34ee37583e018e40fabfe3d15016ef62b837937c8f686"
+        },
+        "quantumultx": {
+          "dropped": [],
+          "path": "QuantumultX/Discord.list",
+          "rules": 28,
+          "sha256": "56a4f6bf2cda82a8dc5d0436a3bce73ab2a54b148638d6f9908d5b24ff263740"
+        },
+        "shadowrocket": {
+          "dropped": [],
+          "path": "Shadowrocket/Discord.list",
+          "rules": 28,
+          "sha256": "c75fa989184916f6c7f30d20167762655d62a1f68cca46192d59be74d1c6cd3a"
+        },
+        "stash": {
+          "dropped": [],
+          "path": "Stash/Discord.list",
+          "rules": 28,
+          "sha256": "4ed78155dfb89e7846bc99396098660de95a3531c644bc9fe993d2db602d71b3"
+        },
+        "surge": {
+          "dropped": [],
+          "path": "Surge/Discord.list",
+          "rules": 28,
+          "sha256": "affb731ca228d3ad68231b591197c78700a4ff6fe0907de89e823f326d19d1f1"
+        }
+      },
+      "sources": [
+        {
+          "author": "v2fly",
+          "bytes": 528,
+          "format": "v2fly-domain-list",
+          "lines": 34,
+          "name": "v2fly-domain-list-community",
+          "role": "primary",
+          "text_sha256": "6e57668fe3c87895036e1b35ce7110ea1872c41850e1e92258dc20517e3d6dc5",
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/discord"
+        }
+      ],
+      "supplement": null,
+      "views": {
+        "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Discord-domainset.conf",
+            "rules": 28,
+            "sha256": "7caafc28df5d72ff617569fb51b5a80c3ea01fe524e6d092df1c81613f285b35"
+          }
+        },
+        "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Discord-domainset.conf",
+            "rules": 28,
+            "sha256": "0028a2f759578a3d7003628967ef3a77868bda408f911ecf4b1bf6517b4df82b"
+          }
+        },
+        "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Discord-domainset.conf",
+            "rules": 28,
+            "sha256": "0a88682353db432cfcae4a5480f8e697f9c40db7c71c01d64b6d62ab5b5ea4a8"
+          }
+        },
+        "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Discord-domainset.conf",
+            "rules": 28,
+            "sha256": "e115cd2e9045ca741af2296f28579b9cafed9b76f526bba06bc33448ceaeaca3"
+          }
+        },
+        "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Discord-domainset.conf",
+            "rules": 28,
+            "sha256": "499e97a77214a5022a32f7dd589d0c8b2639997165b5ffa9f41003cca398f732"
+          }
+        },
+        "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Discord-domainset.conf",
+            "rules": 28,
+            "sha256": "9a7e751ed4b8f2153c1d77afc00df7f97668fc475c8b161b0a728180fea19b36"
+          }
+        }
+      }
+    },
     "Disney": {
       "canonical": {
         "denied_includes": [],
@@ -449,6 +840,10 @@
         "skipped_attributes": 0,
         "skipped_excluded": [],
         "views": [
+          {
+            "name": "domainset",
+            "rules": 173
+          },
           {
             "name": "nonip",
             "rules": 175
@@ -520,6 +915,12 @@
       "supplement": null,
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Disney-domainset.conf",
+            "rules": 173,
+            "sha256": "06c8cdfc1a441fcf3be113b4c5b1219e9421911d75421f21f798663993ced1f0"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.disney.datg.videoplatforms.android.abc",
@@ -531,6 +932,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Disney-domainset.conf",
+            "rules": 173,
+            "sha256": "ffe8a126e1d7c0202b6c4491577d6fe3d53e6dcac3a3a746f92734e6fdff5e50"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.disney.datg.videoplatforms.android.abc",
@@ -542,6 +949,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Disney-domainset.conf",
+            "rules": 173,
+            "sha256": "43674331f8cc55ad087d692aed8e329503dd2433efc43b7906b2b8fae474f102"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.disney.datg.videoplatforms.android.abc",
@@ -553,6 +966,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Disney-domainset.conf",
+            "rules": 173,
+            "sha256": "b0636679e24779ce5493a7b53475e51dbcee0683eedeea29802eb973022bd08d"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.disney.datg.videoplatforms.android.abc",
@@ -564,6 +983,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Disney-domainset.conf",
+            "rules": 173,
+            "sha256": "f6e73b38dd34f43a43340ead25fd3d59aea8cea036b88989494033c36b1643fc"
+          },
           "nonip": {
             "dropped": [],
             "path": "Stash/Disney-nonip.conf",
@@ -572,6 +997,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Disney-domainset.conf",
+            "rules": 173,
+            "sha256": "8c9bd4fd4d41fe97bc231a30884effec12a3833831947e29ff419f51ac501f8a"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/Disney-nonip.conf",
@@ -1002,6 +1433,10 @@
         "skipped_excluded": [],
         "views": [
           {
+            "name": "domainset",
+            "rules": 21
+          },
+          {
             "name": "nonip",
             "rules": 23
           },
@@ -1064,6 +1499,12 @@
       "supplement": null,
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Google-domainset.conf",
+            "rules": 21,
+            "sha256": "58c0a8af01f1814430e929e5e3bda9276a8703c530a5062fbfae2ca5c04b9c84"
+          },
           "ip": {
             "dropped": [],
             "path": "Egern/Google-ip.conf",
@@ -1078,6 +1519,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Google-domainset.conf",
+            "rules": 21,
+            "sha256": "ec9bfff35e3665cea07f2853018145eb35f4f9d02f81ef6d1be033784b665e6e"
+          },
           "ip": {
             "dropped": [],
             "path": "Loon/Google-ip.conf",
@@ -1092,6 +1539,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Google-domainset.conf",
+            "rules": 21,
+            "sha256": "3abd6a3b1c749ea2741a0bf939c41bd9d78a6486caee8577ed4ee09f91331417"
+          },
           "ip": {
             "dropped": [],
             "path": "QuantumultX/Google-ip.conf",
@@ -1106,6 +1559,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Google-domainset.conf",
+            "rules": 21,
+            "sha256": "fcd663bcb7c3b36d66766b258b1bf14c4c933361b3ed335d88afc7888284b25f"
+          },
           "ip": {
             "dropped": [],
             "path": "Shadowrocket/Google-ip.conf",
@@ -1120,6 +1579,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Google-domainset.conf",
+            "rules": 21,
+            "sha256": "bbe5378ef5d705f8b242abfbcc7110790436b91890d21287c9f7a858567284bb"
+          },
           "ip": {
             "dropped": [],
             "path": "Stash/Google-ip.conf",
@@ -1134,6 +1599,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Google-domainset.conf",
+            "rules": 21,
+            "sha256": "b54f727663bd96cb0f5d07f8875166a6d2c89d72baeef787b29f56080479281f"
+          },
           "ip": {
             "dropped": [],
             "path": "Surge/Google-ip.conf",
@@ -1163,6 +1634,10 @@
         "skipped_attributes": 0,
         "skipped_excluded": [],
         "views": [
+          {
+            "name": "domainset",
+            "rules": 47
+          },
           {
             "name": "nonip",
             "rules": 50
@@ -1238,6 +1713,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/HBO-domainset.conf",
+            "rules": 47,
+            "sha256": "a48ddbe3f352d38f6c8f944804effb79c6f7d997eb16e5034ccaa62ccd708268"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hbo.hbonow"
@@ -1248,6 +1729,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/HBO-domainset.conf",
+            "rules": 47,
+            "sha256": "395df061951fabc490f67aa70352466270d1a4937d85bf493aceaafccb0efaf1"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hbo.hbonow"
@@ -1258,6 +1745,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/HBO-domainset.conf",
+            "rules": 47,
+            "sha256": "621f3ec15ed5b4a8a3671fd0503ccd6c732075d70c5289c19b115e2873c7f5cd"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hbo.hbonow"
@@ -1268,6 +1761,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/HBO-domainset.conf",
+            "rules": 47,
+            "sha256": "078724ebb1d05a9824e30cf5a8573983f4282ded808ac224bdcbe01f4f70433b"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hbo.hbonow"
@@ -1278,6 +1777,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/HBO-domainset.conf",
+            "rules": 47,
+            "sha256": "95b30ca5ae81f678bc7d3bcd641af09c47ddc63d78e0eafedebd381365bd906f"
+          },
           "nonip": {
             "dropped": [
               "USER-AGENT,HBO%20NOW*",
@@ -1289,6 +1794,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/HBO-domainset.conf",
+            "rules": 47,
+            "sha256": "655327fdda0b0b45b431809a9173a7ca315a1d67916ffc7fd203a3648e57e3ee"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/HBO-nonip.conf",
@@ -1307,6 +1818,10 @@
         "skipped_attributes": 0,
         "skipped_excluded": [],
         "views": [
+          {
+            "name": "domainset",
+            "rules": 59
+          },
           {
             "name": "nonip",
             "rules": 60
@@ -1379,6 +1894,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Hulu-domainset.conf",
+            "rules": 59,
+            "sha256": "77b975e7565dabd540c2bba364dbc31f75182b193d806e52c5996c4d812b6cf6"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hulu.plus"
@@ -1389,6 +1910,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Hulu-domainset.conf",
+            "rules": 59,
+            "sha256": "fd36efb5e1f43022755c1394d10420aec2869fcd1aee77588057e029c4e7ef9b"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hulu.plus"
@@ -1399,6 +1926,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Hulu-domainset.conf",
+            "rules": 59,
+            "sha256": "5182b29a9cc56b1cbcfc037bcf6a885f3b5ee88df97260545f130bd6ad1dbe5b"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hulu.plus"
@@ -1409,6 +1942,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Hulu-domainset.conf",
+            "rules": 59,
+            "sha256": "2dfaa4157dc85df1c5a48ca301931bf6c2b762e70ba2a1eef882703a28016711"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.hulu.plus"
@@ -1419,6 +1958,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Hulu-domainset.conf",
+            "rules": 59,
+            "sha256": "b9a12d76fb4181ed762b5552de12672930edb78f5e02b0a9fa6c75e0766483e6"
+          },
           "nonip": {
             "dropped": [],
             "path": "Stash/Hulu-nonip.conf",
@@ -1427,6 +1972,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Hulu-domainset.conf",
+            "rules": 59,
+            "sha256": "8af6910ed1c151b013b38d5f524bfa118277ab34d75d98c8d706e3504ec5b7a7"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/Hulu-nonip.conf",
@@ -1811,6 +2362,10 @@
         "skipped_excluded": [],
         "views": [
           {
+            "name": "domainset",
+            "rules": 27
+          },
+          {
             "name": "nonip",
             "rules": 33
           },
@@ -1883,6 +2438,12 @@
       "supplement": null,
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Netflix-domainset.conf",
+            "rules": 27,
+            "sha256": "8b88853cfccc2b9d704ea6baa84c13e46883e766d640a13d7ee1fdb008e1ab88"
+          },
           "ip": {
             "dropped": [],
             "path": "Egern/Netflix-ip.conf",
@@ -1899,6 +2460,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Netflix-domainset.conf",
+            "rules": 27,
+            "sha256": "7e3f8020694f48bd46f055ce8ae781c75411dc3cd72770572065f558baa21a62"
+          },
           "ip": {
             "dropped": [],
             "path": "Loon/Netflix-ip.conf",
@@ -1915,6 +2482,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Netflix-domainset.conf",
+            "rules": 27,
+            "sha256": "d073aaae182e2b998b05e14f5d544d38b2b7c326972dc4e1af6e9f06c1fd270d"
+          },
           "ip": {
             "dropped": [],
             "path": "QuantumultX/Netflix-ip.conf",
@@ -1931,6 +2504,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Netflix-domainset.conf",
+            "rules": 27,
+            "sha256": "20315e8f5b82a9dc12a294062bb9fd35f89d12fe3d2e77d48dbbbfa2bc1f7748"
+          },
           "ip": {
             "dropped": [],
             "path": "Shadowrocket/Netflix-ip.conf",
@@ -1947,6 +2526,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Netflix-domainset.conf",
+            "rules": 27,
+            "sha256": "598a0633cb8680b75d3e1721c1d88f58727ab886ba223e8f6de70e3e0041a463"
+          },
           "ip": {
             "dropped": [],
             "path": "Stash/Netflix-ip.conf",
@@ -1963,6 +2548,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Netflix-domainset.conf",
+            "rules": 27,
+            "sha256": "c96e66db118ad11b1000a9522f75eed12c0e9cbaa592988b34bcc06d60bb7a17"
+          },
           "ip": {
             "dropped": [],
             "path": "Surge/Netflix-ip.conf",
@@ -2117,6 +2708,10 @@
         "skipped_excluded": [],
         "views": [
           {
+            "name": "domainset",
+            "rules": 19
+          },
+          {
             "name": "nonip",
             "rules": 20
           }
@@ -2182,6 +2777,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/ParamountPlus-domainset.conf",
+            "rules": 19,
+            "sha256": "a66d95cb6746c513f55a77974d073851b66ff50c96ebd994fb46fda8b75b41a4"
+          },
           "nonip": {
             "dropped": [],
             "path": "Egern/ParamountPlus-nonip.conf",
@@ -2190,6 +2791,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/ParamountPlus-domainset.conf",
+            "rules": 19,
+            "sha256": "0848dd66969c41a2f7b18412f85550cf8e14ab679a0f6552ac3bf6aff2611cc3"
+          },
           "nonip": {
             "dropped": [],
             "path": "Loon/ParamountPlus-nonip.conf",
@@ -2198,6 +2805,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/ParamountPlus-domainset.conf",
+            "rules": 19,
+            "sha256": "127679213de76b51abdbde97ae705681461830420a35f6671cac0ef4970ca548"
+          },
           "nonip": {
             "dropped": [],
             "path": "QuantumultX/ParamountPlus-nonip.conf",
@@ -2206,6 +2819,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/ParamountPlus-domainset.conf",
+            "rules": 19,
+            "sha256": "341c75a2b3915ee1631a81effe052cc8ce54eae17f1804f95643c60250239bdc"
+          },
           "nonip": {
             "dropped": [],
             "path": "Shadowrocket/ParamountPlus-nonip.conf",
@@ -2214,6 +2833,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/ParamountPlus-domainset.conf",
+            "rules": 19,
+            "sha256": "4c77c2c051ce86bb67a882dc5bcd027652aa4d5b8580916a4f4bda52b25d6b5c"
+          },
           "nonip": {
             "dropped": [
               "USER-AGENT,PPlus*"
@@ -2224,6 +2849,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/ParamountPlus-domainset.conf",
+            "rules": 19,
+            "sha256": "d1bfbc2276b769ef1a3fb5741c28ad348e73730c0e9b5eb34db1c95070739cde"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/ParamountPlus-nonip.conf",
@@ -2242,6 +2873,10 @@
         "skipped_attributes": 0,
         "skipped_excluded": [],
         "views": [
+          {
+            "name": "domainset",
+            "rules": 245
+          },
           {
             "name": "nonip",
             "rules": 246
@@ -2303,6 +2938,12 @@
       "supplement": null,
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/PayPal-domainset.conf",
+            "rules": 245,
+            "sha256": "8f330fd72beb4776a956e1eba5fe17af4d9938f3c5c7d7f07975ad38deba025c"
+          },
           "nonip": {
             "dropped": [],
             "path": "Egern/PayPal-nonip.conf",
@@ -2311,6 +2952,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/PayPal-domainset.conf",
+            "rules": 245,
+            "sha256": "cb41cf8e643269c023b5f3e1e129254272ff047a2482436b78934154de3017e6"
+          },
           "nonip": {
             "dropped": [],
             "path": "Loon/PayPal-nonip.conf",
@@ -2319,6 +2966,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/PayPal-domainset.conf",
+            "rules": 245,
+            "sha256": "0d5e724b57c4dbfdebd5473845ee364c57153bb3d25c3ebfd28c1e007b100afc"
+          },
           "nonip": {
             "dropped": [],
             "path": "QuantumultX/PayPal-nonip.conf",
@@ -2327,6 +2980,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/PayPal-domainset.conf",
+            "rules": 245,
+            "sha256": "7076ba85d81e3c04b17b3a3f04dd73b9f348bf8e67acf420bee65595f78a9e68"
+          },
           "nonip": {
             "dropped": [],
             "path": "Shadowrocket/PayPal-nonip.conf",
@@ -2335,6 +2994,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/PayPal-domainset.conf",
+            "rules": 245,
+            "sha256": "499adc32704451ad62e9cd06a3fd1f8d43fc22cfcf9004ba29ecf72bc00232b3"
+          },
           "nonip": {
             "dropped": [
               "USER-AGENT,PayPal*"
@@ -2345,6 +3010,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/PayPal-domainset.conf",
+            "rules": 245,
+            "sha256": "9d556f61006b0e70fd389938c760f5cf60976625101d1866b472f45add2d571f"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/PayPal-nonip.conf",
@@ -2366,6 +3037,10 @@
         "skipped_attributes": 0,
         "skipped_excluded": [],
         "views": [
+          {
+            "name": "domainset",
+            "rules": 23
+          },
           {
             "name": "nonip",
             "rules": 27
@@ -2441,6 +3116,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/PrimeVideo-domainset.conf",
+            "rules": 23,
+            "sha256": "0cc8ad361d136ea999d777e773cc9a6bb4ca3efa931660a9572986eb4d519278"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.amazon.avod.thirdpartyclient"
@@ -2451,6 +3132,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/PrimeVideo-domainset.conf",
+            "rules": 23,
+            "sha256": "7748de151c9f74fefd08232e6ec1ceb9f14df1f6a6bf3a7cad096f5d716bc57f"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.amazon.avod.thirdpartyclient"
@@ -2461,6 +3148,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/PrimeVideo-domainset.conf",
+            "rules": 23,
+            "sha256": "c63c7bbc19c28a192b64495b943a5499e4f5ae7dd9b054fa6d4be28ab1fb3cb6"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.amazon.avod.thirdpartyclient"
@@ -2471,6 +3164,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/PrimeVideo-domainset.conf",
+            "rules": 23,
+            "sha256": "22c983676888965f6ae261fa3d6fdcdd122dae310dd45c56e47ceecd92f140e7"
+          },
           "nonip": {
             "dropped": [
               "PROCESS-NAME,com.amazon.avod.thirdpartyclient"
@@ -2481,6 +3180,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/PrimeVideo-domainset.conf",
+            "rules": 23,
+            "sha256": "2e1309daea5b7b9d36a0269d5abb725ff7f78d77489d8443bf5bf4b94a2a78f1"
+          },
           "nonip": {
             "dropped": [
               "USER-AGENT,InstantVideo.US*",
@@ -2492,6 +3197,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/PrimeVideo-domainset.conf",
+            "rules": 23,
+            "sha256": "781af7fa4f1a0ef54b2ab94925d578e4223a6be9feccb383bf00e414937c6bc5"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/PrimeVideo-nonip.conf",
@@ -2750,6 +3461,10 @@
         "skipped_excluded": [],
         "views": [
           {
+            "name": "domainset",
+            "rules": 25
+          },
+          {
             "name": "nonip",
             "rules": 28
           },
@@ -2827,6 +3542,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Spotify-domainset.conf",
+            "rules": 25,
+            "sha256": "4e382622d87903a95cbc1ae305ec028431435e808476d876bfa36b6c9536be37"
+          },
           "ip": {
             "dropped": [],
             "path": "Egern/Spotify-ip.conf",
@@ -2843,6 +3564,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Spotify-domainset.conf",
+            "rules": 25,
+            "sha256": "62d38a1bb28e94bb966bf1a36ff923f43cef1edd1131ea8bdd67f61f0314b423"
+          },
           "ip": {
             "dropped": [],
             "path": "Loon/Spotify-ip.conf",
@@ -2859,6 +3586,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Spotify-domainset.conf",
+            "rules": 25,
+            "sha256": "a7d8f10618013052dee2971ad0fbeaae041fcf02f84c27c42241c961593f132c"
+          },
           "ip": {
             "dropped": [],
             "path": "QuantumultX/Spotify-ip.conf",
@@ -2875,6 +3608,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Spotify-domainset.conf",
+            "rules": 25,
+            "sha256": "c5938cad760ab8e09f6982df0710d9b49065961012af27a5257df9117d20b69f"
+          },
           "ip": {
             "dropped": [],
             "path": "Shadowrocket/Spotify-ip.conf",
@@ -2891,6 +3630,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Spotify-domainset.conf",
+            "rules": 25,
+            "sha256": "42996da2de27bd298580dfb9f52f83e31ede529b71b7cba4469daa3f01caf846"
+          },
           "ip": {
             "dropped": [],
             "path": "Stash/Spotify-ip.conf",
@@ -2907,6 +3652,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Spotify-domainset.conf",
+            "rules": 25,
+            "sha256": "e50fd3308ca0083aa8625b0803d6d6035cbcf8449ed717e6692bb753215d7d34"
+          },
           "ip": {
             "dropped": [],
             "path": "Surge/Spotify-ip.conf",
@@ -3576,6 +4327,10 @@
         ],
         "views": [
           {
+            "name": "domainset",
+            "rules": 74
+          },
+          {
             "name": "nonip",
             "rules": 81
           }
@@ -3639,6 +4394,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/TikTok-domainset.conf",
+            "rules": 74,
+            "sha256": "eb8901590355f3d2f305c1bae1023bd613e4e8c407eb45bb8f5b1cbfa30ec076"
+          },
           "nonip": {
             "dropped": [],
             "path": "Egern/TikTok-nonip.conf",
@@ -3647,6 +4408,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/TikTok-domainset.conf",
+            "rules": 74,
+            "sha256": "627018ee4f9118e315875fe77bd31a3657ef0b0cc7973416ca1588f2b23ae634"
+          },
           "nonip": {
             "dropped": [],
             "path": "Loon/TikTok-nonip.conf",
@@ -3655,6 +4422,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/TikTok-domainset.conf",
+            "rules": 74,
+            "sha256": "d0fa2b9e7a9be322af1abda2fad10de42707864231e1333e529102cee7d8b5aa"
+          },
           "nonip": {
             "dropped": [],
             "path": "QuantumultX/TikTok-nonip.conf",
@@ -3663,6 +4436,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/TikTok-domainset.conf",
+            "rules": 74,
+            "sha256": "91336fbf9477c6a7c1daf490bfe95a677cdf9e33bfa400a8338e8d9a7e7ac181"
+          },
           "nonip": {
             "dropped": [],
             "path": "Shadowrocket/TikTok-nonip.conf",
@@ -3671,6 +4450,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/TikTok-domainset.conf",
+            "rules": 74,
+            "sha256": "6b0a4f816073fccb35691959d91a3f944d10c4faa3fa7e63ca60dd39ae50a50d"
+          },
           "nonip": {
             "dropped": [],
             "path": "Stash/TikTok-nonip.conf",
@@ -3679,6 +4464,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/TikTok-domainset.conf",
+            "rules": 74,
+            "sha256": "78bdda85c67af8fd03a1acc245ec4aca6382e0b268b4daa34db42edbf79453cb"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/TikTok-nonip.conf",
@@ -3697,6 +4488,10 @@
         "skipped_attributes": 0,
         "skipped_excluded": [],
         "views": [
+          {
+            "name": "domainset",
+            "rules": 36
+          },
           {
             "name": "nonip",
             "rules": 38
@@ -3773,6 +4568,12 @@
       },
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/Twitch-domainset.conf",
+            "rules": 36,
+            "sha256": "b69197fc0b85dc08b3aa63871246bbff0d034e85a7f5b5d6f51ac7d049698cdb"
+          },
           "ip": {
             "dropped": [],
             "path": "Egern/Twitch-ip.conf",
@@ -3789,6 +4590,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/Twitch-domainset.conf",
+            "rules": 36,
+            "sha256": "8d6b3ff33831501ea6d1b1650dde4c2d8fb7c67ef3ec395e2c36f0ad48ba84e3"
+          },
           "ip": {
             "dropped": [],
             "path": "Loon/Twitch-ip.conf",
@@ -3805,6 +4612,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/Twitch-domainset.conf",
+            "rules": 36,
+            "sha256": "cd45512fa8cd0232c8b8d9d154cb1e7e5376324f6eb3936bf9156e3d9a2c92a7"
+          },
           "ip": {
             "dropped": [],
             "path": "QuantumultX/Twitch-ip.conf",
@@ -3821,6 +4634,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/Twitch-domainset.conf",
+            "rules": 36,
+            "sha256": "5bc9043e7217d7be454b9a97f993431410955bfa557ece9fe82753122ec2ec08"
+          },
           "ip": {
             "dropped": [],
             "path": "Shadowrocket/Twitch-ip.conf",
@@ -3837,6 +4656,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/Twitch-domainset.conf",
+            "rules": 36,
+            "sha256": "88ba1225abebb4b1ab84e882646880396c755b1aa41ac0edaa5247140175dfe1"
+          },
           "ip": {
             "dropped": [],
             "path": "Stash/Twitch-ip.conf",
@@ -3851,6 +4676,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/Twitch-domainset.conf",
+            "rules": 36,
+            "sha256": "f4ed90058bb4ef3c7b4fc8c2196824dda8859981bc3eb2d1e7fb904188f30b1e"
+          },
           "ip": {
             "dropped": [],
             "path": "Surge/Twitch-ip.conf",
@@ -4155,6 +4986,10 @@
         "skipped_excluded": [],
         "views": [
           {
+            "name": "domainset",
+            "rules": 13
+          },
+          {
             "name": "nonip",
             "rules": 14
           }
@@ -4213,6 +5048,12 @@
       "supplement": null,
       "views": {
         "egern": {
+          "domainset": {
+            "dropped": [],
+            "path": "Egern/YouTube-domainset.conf",
+            "rules": 13,
+            "sha256": "555816539b775d6845328e172fea1f83e345a8aa68b07ab6099def6bdd87632c"
+          },
           "nonip": {
             "dropped": [],
             "path": "Egern/YouTube-nonip.conf",
@@ -4221,6 +5062,12 @@
           }
         },
         "loon": {
+          "domainset": {
+            "dropped": [],
+            "path": "Loon/YouTube-domainset.conf",
+            "rules": 13,
+            "sha256": "14926b71ebaa12a2c45de49f094377602076da7a8d566a24975f16737a88c8da"
+          },
           "nonip": {
             "dropped": [],
             "path": "Loon/YouTube-nonip.conf",
@@ -4229,6 +5076,12 @@
           }
         },
         "quantumultx": {
+          "domainset": {
+            "dropped": [],
+            "path": "QuantumultX/YouTube-domainset.conf",
+            "rules": 13,
+            "sha256": "fe628188f42481101e4d5a4e8b21115df257a619043318583cad6aa202c60880"
+          },
           "nonip": {
             "dropped": [],
             "path": "QuantumultX/YouTube-nonip.conf",
@@ -4237,6 +5090,12 @@
           }
         },
         "shadowrocket": {
+          "domainset": {
+            "dropped": [],
+            "path": "Shadowrocket/YouTube-domainset.conf",
+            "rules": 13,
+            "sha256": "9fbb4d15146c08e891ea8807918680eb780a30b85a34b431a42090273cb2ecf7"
+          },
           "nonip": {
             "dropped": [],
             "path": "Shadowrocket/YouTube-nonip.conf",
@@ -4245,6 +5104,12 @@
           }
         },
         "stash": {
+          "domainset": {
+            "dropped": [],
+            "path": "Stash/YouTube-domainset.conf",
+            "rules": 13,
+            "sha256": "1d6ac5c1af8a4cb1912487098ea62cfa9fc2b0e0bb1b9a28fb90dc897371bf90"
+          },
           "nonip": {
             "dropped": [],
             "path": "Stash/YouTube-nonip.conf",
@@ -4253,6 +5118,12 @@
           }
         },
         "surge": {
+          "domainset": {
+            "dropped": [],
+            "path": "Surge/YouTube-domainset.conf",
+            "rules": 13,
+            "sha256": "876bbdf8b7bcb07f2e79c2425fa5c9eddf3cf4aae840a0b7adbde809a0265043"
+          },
           "nonip": {
             "dropped": [],
             "path": "Surge/YouTube-nonip.conf",
@@ -4376,7 +5247,7 @@
   },
   "builder": {
     "files": {
-      "engine/scripts/build.py": "0620a5fb85d10f8ea8d30174d191dacf8e3e4a76f1cba4e811f6c3821f4ffd2f",
+      "engine/scripts/build.py": "487ddc7d8c162b1007093570ed7d38cf3ba2f32dddc99c99bf2267492acf5829",
       "engine/scripts/renderers.py": "ecab388a97c3eb4e75b6a837f2a92a248b06ee29ccf208702f7b158913edd36e"
     },
     "version": "3.0.0"
@@ -4384,6 +5255,6 @@
   "schema_version": 1,
   "source_definition": {
     "path": "engine/sources/apps.yaml",
-    "sha256": "f943a5e1294ba84edbd726a862d9c37e82778a4aeffe79517c460a149c354780"
+    "sha256": "704873a3a5637aa344fe98a4e0af6e90d22a1950cdb97e0e48eebc0476b6193a"
   }
 }

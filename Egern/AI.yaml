@@ -1,6 +1,6 @@
 # Blink Canonical Rules
 # App: AI | Client: egern | View: full
-# Stats: Emitted=92 | Dropped=0
+# Stats: Emitted=103 | Dropped=0
 # Semantics: Domain/Non-IP rules MUST precede IP rules to prevent DNS leaks.
 
 no_resolve: true
@@ -60,6 +60,8 @@ domain_suffix_set:
 - claudeusercontent.com
 - clipdrop.co
 - cloudcode-pa.googleapis.com
+- codeium.com
+- copilot.cloud.microsoft
 - cursor.com
 - cursor.sh
 - deepmind.com
@@ -72,14 +74,19 @@ domain_suffix_set:
 - gemini.google.com
 - generativeai.google
 - generativelanguage.googleapis.com
+- grazie.ai
 - grok.com
 - groq.com
+- hf.co
 - host.livekit.cloud
 - huggingface.co
 - jasper.ai
 - makersuite.google.com
+- manus.im
+- manuscdn.com
 - meta.ai
 - midjourney.com
+- mistral.ai
 - modelcontextprotocol.com
 - modelcontextprotocol.io
 - modelcontextprotocol.net
@@ -93,10 +100,15 @@ domain_suffix_set:
 - opencode.ai
 - perplexity.ai
 - poe.com
+- pplx.ai
 - proactivebackend-pa.googleapis.com
 - replicate.com
 - sora.com
 - turn.livekit.cloud
+- windsurf.com
 - x.ai
 ip_cidr_set:
+- 153.61.224.0/22
 - 160.79.104.0/21
+ip_cidr6_set:
+- 2607:6bc0::/48

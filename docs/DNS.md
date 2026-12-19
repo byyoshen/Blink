@@ -15,17 +15,15 @@ IP 规则，它就可能提前经过本地 DNS，影响 DNS 防污染和后续�
 
 ## 文件怎么选
 
-同一 App 的非 IP 段只会提供以下两种名称之一：
+每个 App 都会派生非 IP 段与（存在 IP 规则时的）IP 段视图：
 
 | 文件 | 内容 | Surge 引用方式 |
 | --- | --- | --- |
-| `<App>-domainset.conf` | 只有域名与域名后缀 | `DOMAIN-SET` |
-| `<App>-nonip.conf` | 非 IP 规则，可能包含关键词或其他客户端支持的类型 | `RULE-SET` |
-| `<App>-ip.conf` | IP 段；没有 IP 规则的 App 不提供 | `RULE-SET` |
+| `<App>-domainset.conf` | 该 App 的全部纯域名与域名后缀 | `DOMAIN-SET`（配 `extended-matching`） |
+| `<App>-nonip.conf` | 仅当含关键词、UA 或进程名时额外产出，含完整非 IP 规则 | `RULE-SET`（配 `extended-matching`） |
+| `<App>-ip.conf` | IP 段；没有 IP 规则的 App 不提供 | `RULE-SET`（配 `no-resolve`） |
 
-上表的引用关键字针对 Surge。其他客户端的格式不同，sing-box 的视图文件为 JSON；
-请在 [Blink 门户](https://blink.wendylala.com/) 选择自己的客户端后复制对应片段。
-引用类型写错可能没有明显报错，却没有按预期分流。
+纯域名 App 只提供 `-domainset.conf`；含关键词、UA 或进程名的 App 同时保留 `-domainset.conf`（供旧链接向后兼容，不产生 404）与 `-nonip.conf`（新配置只需引用 `-nonip.conf`，请勿将两者同时写入同一份配置）。上表的引用关键字针对 Surge；其他 Apple 客户端（Shadowrocket / Loon / Stash / Egern / Quantumult X）语法各不相同，请在 [Blink 门户](https://blink.wendylala.com/) 选择对应客户端后直接复制片段。引用类型写错可能没有明显报错，却无法按预期分流。
 
 ## 添加时检查这三件事
 
@@ -33,8 +31,7 @@ IP 规则，它就可能提前经过本地 DNS，影响 DNS 防污染和后续�
 2. 保留门户给出的引用类型、格式和客户端支持的 `no-resolve` 设置，不要跨客户端照抄。
 3. 导入后查看客户端日志，确认目标 App 命中了预期规则和策略，而非仅确认下载成功。
 
-`no-resolve` 在支持它的规则位置用于避免仅为匹配 IP 规则而触发 DNS 解析。
-各客户端的能力和语法不一致，不支持的字段不能通过改名硬加。
+`no-resolve` 在前置 IP 规则位置用于避免待代理域名提前触发本地 DNS 解析；基线配置仅在最后一道兜底前的中国大陆 IP 规则放开本地国内加密 DNS 解析，使未收录的国内长尾网站直连而不绕道海外代理。各客户端的能力和语法不一致，不支持的字段不能通过改名硬加。
 
 完整基线配置见 [Profiles](../Profiles/)，使用方式与来源许可见
 [README](../README.md) 和 [第三方声明](../THIRD_PARTY_NOTICES.md)。
